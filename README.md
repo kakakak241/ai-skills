@@ -53,7 +53,9 @@ npx skills list
 
 ### Аудио
 
-- [Игровой звук и музыка](audio/elevenlabs.md)
+- [Music Production: локальная музыка](audio/music-production.md)
+- [Sound Effects: локальные эффекты](audio/sound-effects.md)
+- [ElevenLabs: облачная генерация музыки и эффектов](audio/elevenlabs.md)
 
 ### Автоматизация
 
