@@ -54,6 +54,7 @@ npx skills list
 ### Аудио
 
 - [Music Production: локальная музыка](audio/music-production.md)
+- [Music Composition Skills: композиция, гармония и оркестровка](audio/music-composition-skills.md)
 - [Sound Effects: локальные эффекты](audio/sound-effects.md)
 - [ElevenLabs: облачная генерация музыки и эффектов](audio/elevenlabs.md)
 
