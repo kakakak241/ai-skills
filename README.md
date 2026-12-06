@@ -2,6 +2,15 @@
 
 Личный каталог готовых AI-навыков: ссылки на оригиналы, короткие описания и команды установки. Копий чужих навыков здесь нет.
 
+## Основные наборы
+
+| Набор | Зачем нужен |
+|---|---|
+| [Superpowers](development/superpowers.md) | Планирование, отладка, тесты и ревью. |
+| [Scenario Godot Expert](gamedev/engines/godot-scenario.md) | Сцены, GDScript, UI, рендер и экспорт Godot. |
+| [Scenario Unity Expert](gamedev/engines/unity-scenario.md) | Сцены, C#, UI, мобильные сборки и проверка в Unity. |
+| [Scenario Blender Expert](art/blender/scenario-expert.md) | Модели, UV, материалы, риг и экспорт. |
+
 ## Установка
 
 Запускай из корня нужного проекта. Для Claude Code замени `codex` на `claude-code`, для Cursor — на `cursor`. Сначала просмотри исходник и скрипты, потом устанавливай только то, что нужно.
