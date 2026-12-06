@@ -127,6 +127,12 @@
 | [Surge XT](https://surge-synthesizer.github.io/) | Синтезатор. |
 | [FFmpeg](https://ffmpeg.org/) | Пакетная обработка и экспорт аудио/видео. |
 
+## Музыкальный продакшен через LLM
+
+- [LLM Music Studio](../audio/llm-music-studio.md) — Strudel, DawDreamer, MCP, синтезаторы, сэмплы и анализ.
+- [Music Research & Community](../audio/music-research.md) — научные публикации и практические эксперименты.
+- [Beat Production Workflow](../audio/beat-production-workflow.md) — оригинальные инструментальные биты, рендер и QA.
+
 ## Документация, референсы и релиз
 
 | Ресурс | Что искать и ограничения |
