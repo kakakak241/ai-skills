@@ -59,6 +59,9 @@ npx skills list
 
 ### Аудио
 
+- [LLM Music Studio: музыкальный код, DAW, MCP и битмейкинг](audio/llm-music-studio.md)
+- [Music Research & Community: исследования, форумы и эксперименты](audio/music-research.md)
+- [Beat Production Workflow: автономное создание инструментальных битов](audio/beat-production-workflow.md)
 - [Music Production: локальная музыка](audio/music-production.md)
 - [Music Composition Skills: композиция, гармония и оркестровка](audio/music-composition-skills.md)
 - [Sound Effects: локальные эффекты](audio/sound-effects.md)
