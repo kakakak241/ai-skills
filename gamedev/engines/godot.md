@@ -30,3 +30,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godo
 | Навык | Зачем нужен | Установка |
 |---|---|---|
 | [godot-gamedev](https://skills.sh/setcodes/gamedev-skills/godot-gamedev) | Общий помощник для существующего Godot-проекта. | `npx skills add setcodes/gamedev-skills -a codex --skill godot-gamedev` |
+
+## Освещение и отражения
+
+- [HDRI / IBL и ReflectionProbe в Godot Forward+](../../art/materials/hdri-lighting.md) — настройка окружения, металлических материалов и производительности.

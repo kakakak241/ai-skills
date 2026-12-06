@@ -51,6 +51,8 @@ npx skills list
 
 ### Арт и интерфейсы
 
+- [HDRI — освещение, отражения и Godot Forward+](art/materials/hdri-lighting.md)
+
 - [PBR Materials — Material Maker, Materialize, AI и Godot](art/materials/pbr-tools.md)
 - [Blender Expert — Scenario](art/blender/scenario-expert.md)
 - [Генеративные ассеты — Scenario](art/generation/scenario.md)
