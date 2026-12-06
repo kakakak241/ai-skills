@@ -44,7 +44,8 @@
 | [ambientCG](https://ambientcg.com/) | Материалы PBR, сканы и HDRI; [CC0](https://docs.ambientcg.com/license/). |
 | [CGBookcase](https://www.cgbookcase.com/) | PBR-текстуры, CC0 по условиям каталога. |
 | [ShareTextures](https://www.sharetextures.com/) | Текстуры и модели; сверять текущие [условия](https://www.sharetextures.com/p/license), в том числе ограничения перераспространения. |
-| [3DTextures](https://3dtextures.me/) | Бесшовные PBR, проверять условия выбранного файла. |
+| [TextureCan](https://www.texturecan.com/) | Бесплатные бесшовные PBR-материалы (включая камень, песок, дерево и металл); [CC0](https://www.texturecan.com/terms/). Разрешение и комплект карт проверять на странице ассета. |
+| [3DTextures.me](https://3dtextures.me/) | Бесплатные бесшовные PBR-материалы, включая природные и стилизованные; [CC0](https://3dtextures.me/about/). Базовые загрузки бесплатны, часть 2K/4K и исходников Substance доступна через Patreon. |
 | [Textures.com](https://www.textures.com/) | Фото и материалы; бесплатные лимиты/платные тарифы, условия платформы. |
 | [Poly Haven HDRIs](https://polyhaven.com/hdris) | HDRI для света, отражений и окружения; CC0. |
 | [MatCap Library](https://github.com/nidorx/matcaps) | MatCap-карты для стилизованного рендеринга/предпросмотра; проверить LICENSE. |
