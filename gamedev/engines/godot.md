@@ -43,3 +43,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godo
 ## GPU Compute и интерактивные материалы
 
 - [Hybrid Terrain & Neural Physics](../physics/hybrid-terrain-neural.md) — RenderingDevice, Vulkan/GDExtension, GPU-resident simulation, MPM, SDF, upsampling и проверка производительности.
+
+## Воксельные и деформируемые миры
+
+- [Voxel Tools / Zylann](godot-voxel-tools.md) — оригинальная MIT-библиотека, Transvoxel, SDF, LOD, трипланарные материалы и архитектура интеграции с GPU-физикой. Для гладкого или кубического воксельного ландшафта сначала оцени совместимый релиз и существующее физическое ядро.

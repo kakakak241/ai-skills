@@ -21,6 +21,7 @@
 
 | Источник | Что исследовать |
 |---|---|
+| [Voxel Tools](../engines/godot-voxel-tools.md) | MIT-инфраструктура воксельного мира и гладкого Transvoxel-рендеринга; кандидат для статической поверхности, не MPM-решатель |
 | [Nebula](https://github.com/20niship/nebula) | Vulkan MPM, Drucker–Prager, контакты, локальный домен |
 | [AGX Terrain](https://www.algoryx.se/documentation/complete/agx/tags/latest/doc/UserManual/source/agxTerrain.html) | Инженерный multiscale earthmoving, активные зоны и передача материала; коммерческий продукт, не считать открытым кодом |
 | [Vortex Studio: realistic soil](https://cm-labs.com/en/resource/rendering-even-more-realistic-soil-in-vortex-studio/) | Гибрид heightfield/particles, screen-space mesh; визуальная реконструкция вместо показа всех крупных точек |

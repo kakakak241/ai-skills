@@ -116,6 +116,7 @@
 | Ресурс | Что искать и ограничения |
 |---|---|
 | [Blender](https://www.blender.org/) | Модели, UV, риг, анимации, PBR, Python API. |
+| [Voxel Tools for Godot](https://github.com/Zylann/godot_voxel) | MIT-библиотека объёмного ландшафта, кубический и гладкий meshing, LOD; [документация и workflow](../gamedev/engines/godot-voxel-tools.md). |
 | [Blockbench](https://www.blockbench.net/) | Блоковые модели и текстуры. |
 | [MagicaVoxel](https://ephtracy.github.io/) | Voxel-арт, окружение и props. |
 | [Krita](https://krita.org/) | 2D-арт и спрайты. |

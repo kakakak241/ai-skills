@@ -18,3 +18,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 Для песка, снега, грязи, деформируемого грунта и массовых GPU-частиц сначала прочитай [Hybrid Terrain & Neural Physics](physics/hybrid-terrain-neural.md), затем оригиналы physics-tuning, performance-optimization, shader-programming, scenario-godot-expert и systematic-debugging. Сначала измеряй поведение и frame time; не обучай модели с нуля без согласия.
 
 Для поиска ассетов, демо, devlogs, game jams и публикации на itch.io используй [каталог itch.io](../resources/itch-io.md) и itch-publish.
+
+## Маршрутизация воксельных миров
+
+Для кубического или сглаженного деформируемого ландшафта Godot, Transvoxel, SDF, LOD, пещер и трипланарных материалов сначала прочитай [Voxel Tools](engines/godot-voxel-tools.md). Для физики грунта дополнительно используй [Hybrid Terrain & Neural Physics](physics/hybrid-terrain-neural.md); не путай визуальное сглаживание с физической симуляцией.
