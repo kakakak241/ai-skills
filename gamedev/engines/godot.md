@@ -31,6 +31,10 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godo
 |---|---|---|
 | [godot-gamedev](https://skills.sh/setcodes/gamedev-skills/godot-gamedev) | Общий помощник для существующего Godot-проекта. | `npx skills add setcodes/gamedev-skills -a codex --skill godot-gamedev` |
 
+## Локализация
+
+- [TranslationServer и локализация игр](godot-localization.md) — архитектура переводов, локали, CJK-шрифты, проверка и экспорт.
+
 ## Освещение и отражения
 
 - [HDRI / IBL и ReflectionProbe в Godot Forward+](../../art/materials/hdri-lighting.md) — настройка окружения, металлических материалов и производительности.
