@@ -17,6 +17,8 @@
 | [scenario-godot-ui](https://skills.sh/scenario-labs/skills/scenario-godot-ui) | Меню, HUD, Control, темы и адаптивность. |
 | [scenario-godot-vfx](https://skills.sh/scenario-labs/skills/scenario-godot-vfx) | GPU-частицы, эффекты и визуальный отклик. |
 
+При работе с видимым текстом, настройками языка, магазином или редактором дополнительно используй [руководство по TranslationServer и локализации](godot-localization.md).
+
 Установи семейство вместе с `*-expert`.
 
 ```sh
