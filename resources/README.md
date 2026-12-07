@@ -74,6 +74,8 @@
 
 ## Звуковые эффекты (SFX, Foley, ambience)
 
+**Практика:** [пайплайн игрового звука, инструменты и пример Marble Falls](../audio/game-audio-workflow.md).
+
 | Ресурс | Что искать и ограничения |
 |---|---|
 | [Freesound](https://freesound.org/) | Реальные записи песка, стекла, металла, механизмов; [лицензии по файлам](https://freesound.org/help/faq/#licenses), исключать NC. |
