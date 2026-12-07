@@ -13,3 +13,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill game
 ```
 
 Подставь нужное имя из таблицы в `--skill`.
+
+
+## itch.io
+
+[Практическое руководство: ассеты, страница проекта, демо, butler, devlogs, playtests и лицензии](../resources/itch-io.md). Публикуй только после разрешения владельца проекта, проверки сборки и условий платформы.

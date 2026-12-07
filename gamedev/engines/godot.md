@@ -38,3 +38,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godo
 ## Освещение и отражения
 
 - [HDRI / IBL и ReflectionProbe в Godot Forward+](../../art/materials/hdri-lighting.md) — настройка окружения, металлических материалов и производительности.
+
+
+## GPU Compute и интерактивные материалы
+
+- [Hybrid Terrain & Neural Physics](../physics/hybrid-terrain-neural.md) — RenderingDevice, Vulkan/GDExtension, GPU-resident simulation, MPM, SDF, upsampling и проверка производительности.

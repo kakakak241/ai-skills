@@ -28,6 +28,7 @@ npx skills list
 ### Ресурсы для разработки игр
 
 - [Game Development Resources](resources/README.md) — 3D-модели, PBR, спрайты, UI, шрифты, анимации, SFX, музыка, сэмплы, программы и документация; правила лицензирования.
+- [itch.io — ассеты, инструменты, демо и публикация](resources/itch-io.md).
 
 ### Разработка и тестирование
 
@@ -38,6 +39,7 @@ npx skills list
 
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
+- [Hybrid Terrain & Neural Physics](gamedev/physics/hybrid-terrain-neural.md) — интерактивный песок и грунт, готовые модели, GPU MPM, процедурный upsampling и бенчмарки.
 - [Godot](gamedev/engines/godot.md)
 - [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — 11 языков, CSV/PO, шрифты, региональные локали, тесты.
 - [Unity](gamedev/engines/unity.md)

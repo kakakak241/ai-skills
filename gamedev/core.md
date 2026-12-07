@@ -23,3 +23,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill crea
 ```
 
 Подставь нужное имя из таблицы в `--skill`.
+
+
+## Физика материалов и массовые частицы
+
+- [Hybrid Terrain & Neural Physics](physics/hybrid-terrain-neural.md) — MPM/PBD/XPBD, объёмный грунт, GPU-реконструкция, предобученные модели, визуальная супердетализация, измеримые критерии приёмки.
