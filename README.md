@@ -39,6 +39,7 @@ npx skills list
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
 - [Godot](gamedev/engines/godot.md)
+- [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — 11 языков, CSV/PO, шрифты, региональные локали, тесты.
 - [Unity](gamedev/engines/unity.md)
 - [Производство и релиз](gamedev/production-release.md)
 - [Жанры и игровые системы](gamedev/genres.md)
