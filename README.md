@@ -39,6 +39,7 @@ npx skills list
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
 - [Godot](gamedev/engines/godot.md)
+- [Интерактивный грунт, GPU MPM и Neural Physics](gamedev/interactive-terrain.md)
 - [Unity](gamedev/engines/unity.md)
 - [Производство и релиз](gamedev/production-release.md)
 - [Жанры и игровые системы](gamedev/genres.md)
