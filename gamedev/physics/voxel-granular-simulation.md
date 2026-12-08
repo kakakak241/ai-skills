@@ -25,6 +25,11 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill phys
 | [MultiMesh](https://docs.godotengine.org/en/stable/classes/class_multimesh.html), [GPU Particles](https://docs.godotengine.org/en/stable/classes/class_gpuparticles3d.html) | Инстансы кубиков, интерполяция предыдущей и текущей позы в шейдере, отдельная декоративная пыль без массы. Для гладкой поверхности: поле плотности, извлечение поверхности, трипланарный PBR, микро-зёрна и [Sand 03](https://polyhaven.com/a/sand_03) / [Dense Sand](https://polyhaven.com/a/dense_sand). Это оформление, не дополнительная симуляция. |
 | [MSYS2 UCRT64](https://www.msys2.org/docs/environments/), [CMake/CTest](https://cmake.org/cmake/help/latest/manual/ctest.1.html), [Godot Movie Maker](https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html), [FFmpeg](https://ffmpeg.org/) | Windows-сборка, нативные регрессии, GPU-реплеи и видео. Результаты при записи не использовать как замер FPS. |
 
+## Генерация формы частиц для DEM
+
+- [CLUMP](https://github.com/vsangelidakis/CLUMP) ([статья в SoftwareX](https://doi.org/10.1016/j.softx.2021.100735)) — набор скриптов Python и MATLAB для приближения неровной частицы набором перекрывающихся или неперекрывающихся сфер. Экспортирует наборы сфер для DEM и может восстановить триангулированную поверхность в STL.
+- Это офлайн-подготовка геометрии, не решатель физики. Сравни точность формы, число сфер и стоимость контактов. Проверь массу и инерцию с учётом перекрытий: объёмы сфер нельзя просто складывать. Код Python-версии поставляется с [GPLv3](https://github.com/vsangelidakis/CLUMP/blob/master/CLUMP_Python/LICENSE); перед распространением проверяй лицензии конкретной реализации, зависимостей и исходных моделей.
+
 ## Исследования и зачем их читать
 
 | Первоисточник | Практическая польза |
