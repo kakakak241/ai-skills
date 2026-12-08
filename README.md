@@ -40,6 +40,7 @@ npx skills list
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
 - [Hybrid Terrain & Neural Physics](gamedev/physics/hybrid-terrain-neural.md) — интерактивный песок и грунт, готовые модели, GPU MPM, процедурный upsampling и бенчмарки.
+- [Digger: воксельный песок и физика копания](gamedev/physics/digger-voxel-sand.md) — использованные технологии, первоисточники и границы экспериментов.
 - [Godot](gamedev/engines/godot.md)
 - [Godot Voxel Tools](gamedev/engines/godot-voxel-tools.md) — Transvoxel, SDF, разрушаемый ландшафт, трипланарные PBR-материалы, LOD и интеграция с Nebula.
 - [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — 11 языков, CSV/PO, шрифты, региональные локали, тесты.
