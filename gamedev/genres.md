@@ -17,3 +17,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill plat
 ```
 
 Подставь нужное имя из таблицы в `--skill`.
+
+## Карточные автобаттлеры в Roblox
+
+[Card games / autobattlers](engines/roblox/card-games.md) — чистое серверное ядро, общий пул, seeded combat, боты, экономика, UI и инварианты. Используй вместе с оригинальным навыком card-game.
