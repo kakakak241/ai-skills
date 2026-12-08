@@ -55,7 +55,8 @@ npx skills list
 - [Unreal Engine 5](gamedev/engines/unreal.md)
 - [Веб-игры](gamedev/engines/web.md)
 - [Roblox](gamedev/engines/roblox.md) — навыки, UI, реклама.
-- [Roblox — техническая база знаний](gamedev/engines/roblox/README.md) — 18 руководств по архитектуре, мультиплееру, графике, тестам и релизу.
+- [Roblox — техническая база знаний](gamedev/engines/roblox/README.md) — 19 руководств по архитектуре, мультиплееру, графике, тестам и релизу.
+- [Roblox — адаптивный матчмейкинг и MMR](gamedev/engines/roblox/matchmaking.md) — Automatic, регионы, FFA ranking, FlexMatch, распределенные очереди.
 - [Другие движки](gamedev/engines/other.md)
 - [Godot Expert — Scenario](gamedev/engines/godot-scenario.md)
 - [Unity Expert — Scenario](gamedev/engines/unity-scenario.md)

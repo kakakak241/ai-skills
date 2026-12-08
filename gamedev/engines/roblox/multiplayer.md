@@ -22,3 +22,5 @@ Roblox предоставляет размещение игровых серве
 Сначала реализовать одиночный сервер и ботов; затем реальные сессии из разных серверов. Телепорты проверяются в опубликованном закрытом тестовом окружении, а не только Studio. Нативный matchmaking выбирает подходящий публичный сервер и не заменяет собственную систему комнат.
 
 Источники: [Teleport](https://create.roblox.com/docs/projects/teleport), [private servers](https://create.roblox.com/docs/projects/teleport-private-servers), [MemoryStore](https://create.roblox.com/docs/cloud-services/memory-stores), [matchmaking](https://create.roblox.com/docs/matchmaking), [MessagingService](https://create.roblox.com/docs/reference/engine/classes/MessagingService).
+
+Для автоматического поиска, latency/skill scoring, FFA рейтинга и распределенного claim protocol см. [адаптивный матчмейкинг](matchmaking.md).

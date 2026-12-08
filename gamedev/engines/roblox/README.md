@@ -4,6 +4,7 @@
 
 - [UI и Drag & Drop](ui.md)
 - [Мультиплеер и комнаты](multiplayer.md)
+- [Адаптивный матчмейкинг, MMR и регионы](matchmaking.md)
 - [Сетевая безопасность](networking-security.md)
 - [Rojo, Luau и Studio MCP](development-tools.md)
 - [Карточные игры](card-games.md)
