@@ -1,6 +1,6 @@
 # Game Development Resources
 
-Каталог полезных сайтов для разработчиков и AI-агентов. Приоритет — бесплатные ресурсы с допустимым коммерческим использованием; на некоторых сайтах есть платные материалы. Здесь ссылки, не копии ассетов. Подходит для Sand Falls, Use Your Head и будущих проектов на Godot, Unity и Unreal.
+Каталог полезных сайтов для разработчиков и AI-агентов. Приоритет — бесплатные ресурсы с допустимым коммерческим использованием; на некоторых сайтах есть платные материалы. Здесь ссылки, не копии ассетов.
 
 ## Правила лицензирования и работы агента
 
@@ -76,7 +76,7 @@
 
 ## Звуковые эффекты (SFX, Foley, ambience)
 
-**Практика:** [пайплайн игрового звука, инструменты и пример Marble Falls](../audio/game-audio-workflow.md).
+**Практика:** [пайплайн игрового звука, инструменты](../audio/game-audio-workflow.md).
 
 | Ресурс | Что искать и ограничения |
 |---|---|
@@ -153,17 +153,17 @@
 | [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/gaming/accessibility/guidelines) | Критерии доступности игровых интерфейсов. |
 | [Creative Commons](https://creativecommons.org/share-your-work/cclicenses/) | Справочник по CC-лицензиям и их условиям. |
 
-## Быстрый выбор для Sand Falls
+## Быстрый выбор по типу ассета
 
 | Задача | Начни здесь |
 |---|---|
-| Песок и PBR | [Poly Haven Dense Sand](https://polyhaven.com/a/dense_sand), ambientCG |
-| Трубы и механизмы | Sketchfab, Poly Haven Models, Kenney; [Marble Kit](https://kenney.nl/assets/marble-kit) для прототипа |
-| Стекло и шарики | Нативные материалы Godot, HDRI Poly Haven; текстуры только по необходимости |
+| Фотограмметрия и PBR | [Poly Haven Dense Sand](https://polyhaven.com/a/dense_sand), ambientCG |
+| Модели для прототипов | Sketchfab, Poly Haven Models, Kenney; [Marble Kit](https://kenney.nl/assets/marble-kit) для прототипа |
+| Стекло и металл | Нативные материалы Godot, HDRI Poly Haven; текстуры только по необходимости |
 | Копание, осыпание и столкновения | Freesound, Sonniss (с проверкой условий), Kenney [Impact Sounds](https://kenney.nl/assets/impact-sounds) |
 | Музыка | Incompetech, OpenGameArt или оригинальная композиция с [Music Composition Skills](../audio/music-composition-skills.md) + [Music Production](../audio/music-production.md) и разрешёнными сэмплами |
 | UI | Kenney, Game-icons.net, Google Fonts, Game UI Database как референс |
-| Воксельные персонажи Use Your Head | Quaternius, KayKit, Blockbench, Mixamo |
+| Воксельные персонажи и анимации | Quaternius, KayKit, Blockbench, Mixamo |
 
 Поиск звуков: `sand digging`, `sand pouring`, `marble rolling`, `glass clink`, `marbles collision`, `soft metallic impact`, `soft UI click`, `reward chime`.
 

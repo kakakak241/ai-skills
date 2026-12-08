@@ -1,6 +1,6 @@
 # ai-skills
 
-Личный каталог готовых AI-навыков: ссылки на оригиналы, короткие описания и команды установки. Копий чужих навыков здесь нет.
+Каталог готовых AI-навыков: ссылки на оригиналы, короткие описания и команды установки. Копий чужих навыков здесь нет.
 
 Также здесь собраны полезные сайты, бесплатные ассеты и инструменты для разработки игр.
 
@@ -40,10 +40,10 @@ npx skills list
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
 - [Hybrid Terrain & Neural Physics](gamedev/physics/hybrid-terrain-neural.md) — интерактивный песок и грунт, готовые модели, GPU MPM, процедурный upsampling и бенчмарки.
-- [Digger: воксельный песок и физика копания](gamedev/physics/digger-voxel-sand.md) — использованные технологии, первоисточники и границы экспериментов.
+- [Воксельный грунт и гранулярная симуляция](gamedev/physics/voxel-granular-simulation.md) — MPM, гибридное хранение, контакты и проверка качества.
 - [Godot](gamedev/engines/godot.md)
 - [Godot Voxel Tools](gamedev/engines/godot-voxel-tools.md) — Transvoxel, SDF, разрушаемый ландшафт, трипланарные PBR-материалы, LOD и интеграция с Nebula.
-- [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — 11 языков, CSV/PO, шрифты, региональные локали, тесты.
+- [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — CSV/PO, шрифты, региональные локали, тесты.
 - [Unity](gamedev/engines/unity.md)
 - [Производство и релиз](gamedev/production-release.md)
 - [Жанры и игровые системы](gamedev/genres.md)
@@ -81,4 +81,4 @@ npx skills list
 
 - [Python и генераторы](automation/python.md)
 
-Чтобы добавить подборку, положи её в подходящую папку и добавь ссылку сюда.
+Чтобы добавить подборку, положи её в подходящую папку и добавь ссылку сюда. Здесь остаются переносимые навыки, методы, исследования и ссылки. Брифы, внутренние ссылки, настройки железа и замеры конкретных проектов храни в их собственной документации.
