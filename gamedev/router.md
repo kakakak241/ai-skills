@@ -19,6 +19,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 
 Для кубического песка, инструментов и локального MPM см. [воксельный грунт и гранулярную симуляцию](physics/voxel-granular-simulation.md).
 
+Для отдельных тел, которые перекатываются и удерживаются в инструменте, см. [GPU DEM](physics/gpu-dem.md).
+
 Для поиска ассетов, демо, devlogs, game jams и публикации на itch.io используй [каталог itch.io](../resources/itch-io.md) и itch-publish.
 
 ## Маршрутизация воксельных миров

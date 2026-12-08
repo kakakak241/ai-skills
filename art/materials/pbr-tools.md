@@ -48,6 +48,8 @@
 
 ## Экспорт PBR и Godot 4 Forward+
 
+Для инстансов и переноса карт между формами см. [PBR для массовых инстансов](pbr-instanced-materials.md).
+
 [Официальная документация StandardMaterial3D / ORMMaterial3D](https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html).
 
 | Карта | Настройка |

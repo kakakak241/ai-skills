@@ -41,6 +41,7 @@ npx skills list
 - [Общие дисциплины разработки игр](gamedev/core.md)
 - [Hybrid Terrain & Neural Physics](gamedev/physics/hybrid-terrain-neural.md) — интерактивный песок и грунт, готовые модели, GPU MPM, процедурный upsampling и бенчмарки.
 - [Воксельный грунт и гранулярная симуляция](gamedev/physics/voxel-granular-simulation.md) — MPM, гибридное хранение, контакты и проверка качества.
+- [GPU DEM для сыпучих твёрдых тел](gamedev/physics/gpu-dem.md) — clumps, контакты, Vulkan и воспроизводимые тесты.
 - [Godot](gamedev/engines/godot.md)
 - [Godot Voxel Tools](gamedev/engines/godot-voxel-tools.md) — Transvoxel, SDF, разрушаемый ландшафт, трипланарные PBR-материалы, LOD и интеграция с Nebula.
 - [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — CSV/PO, шрифты, региональные локали, тесты.
@@ -59,6 +60,7 @@ npx skills list
 - [HDRI — освещение, отражения и Godot Forward+](art/materials/hdri-lighting.md)
 
 - [PBR Materials — Material Maker, Materialize, AI и Godot](art/materials/pbr-tools.md)
+- [PBR для массовых инстансов](art/materials/pbr-instanced-materials.md) — перенос карт с GLB и сравнение материалов в движке.
 - [Blender Expert — Scenario](art/blender/scenario-expert.md)
 - [Генеративные ассеты — Scenario](art/generation/scenario.md)
 - [Арт-дирекшен и UI/UX](art/ui-ux.md)
