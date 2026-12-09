@@ -43,6 +43,7 @@ npx skills list
 
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
+- [Кооперативные 3D-игры](gamedev/coop-architecture.md) — переиспользуемое сетевое ядро, физика и голос; [стеки и проверки релиза](gamedev/coop-stacks.md).
 - [Hybrid Terrain & Neural Physics](gamedev/physics/hybrid-terrain-neural.md) — интерактивный песок и грунт, готовые модели, GPU MPM, процедурный upsampling и бенчмарки.
 - [Воксельный грунт и гранулярная симуляция](gamedev/physics/voxel-granular-simulation.md) — MPM, гибридное хранение, контакты и проверка качества.
 - [GPU DEM для сыпучих твёрдых тел](gamedev/physics/gpu-dem.md) — clumps, контакты, Vulkan и воспроизводимые тесты.

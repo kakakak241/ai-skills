@@ -27,6 +27,10 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 
 Для кубического или сглаженного деформируемого ландшафта Godot, Transvoxel, SDF, LOD, пещер и трипланарных материалов сначала прочитай [Voxel Tools](engines/godot-voxel-tools.md). Для физики грунта дополнительно используй [Hybrid Terrain & Neural Physics](physics/hybrid-terrain-neural.md); не путай визуальное сглаживание с физической симуляцией.
 
+## Маршрутизация PC/консольного кооператива
+
+Для 3D PvE с хостом на ПК прочитай [архитектуру кооператива](coop-architecture.md) и [критерии выбора стека](coop-stacks.md). Затем открой оригиналы навыков по multiplayer, physics-tuning, audio-design и headless testing для выбранного движка. Не выдавай LAN за реальный Relay и не предполагай совместимость консольных SDK по рабочей PC-сборке.
+
 ## Маршрутизация Roblox
 
 Для любой задачи Roblox сначала открыть [каталог Roblox](engines/roblox.md), [технические руководства](engines/roblox/README.md) и [правила агента](engines/roblox/AGENTS.md). Выбирать только нужные оригинальные навыки. Multiplayer: multiplayer + networking-security + persistence; UI: ui; импорт/перенос: asset-pipeline + rendering + engine-migration; карточки: card-games; релиз: testing + publishing. Проверять Studio/MCP по доступности и не объявлять неподтвержденный runtime готовым.
