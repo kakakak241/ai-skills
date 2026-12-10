@@ -38,6 +38,7 @@ npx skills list
 
 - [Superpowers](development/superpowers.md)
 - [Тестирование и архитектура](development/testing.md)
+- [Unity и Godot из терминала](development/game-engine-cli.md) — CLI, headless-тесты, сборка и workflow для AI-агентов.
 
 ### Разработка игр
 

@@ -52,3 +52,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godo
 
 - [Архитектура кооператива](../coop-architecture.md) — MultiplayerAPI, сменный транспорт, авторитет хоста, физический захват и голос.
 - [Стеки и тестирование](../coop-stacks.md) — ENet для LAN, Steam/EOS для онлайна, кроссплей и консольные ограничения.
+
+## CLI и автоматизация
+
+- [Unity и Godot из терминала](../../development/game-engine-cli.md) — работа без окна редактора, проверка и экспорт.
