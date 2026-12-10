@@ -45,6 +45,8 @@ npx skills list
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
 - [Кооперативные 3D-игры](gamedev/coop-architecture.md) — переиспользуемое сетевое ядро, физика и голос; [стеки и проверки релиза](gamedev/coop-stacks.md).
+- [Unity Steam Co-op — FishNet, FishySteamworks, MetaVoiceChat](gamedev/engines/unity-steam-coop.md) — CLI-first, сетевые API, интеграция, физика, голос и релизные тесты.
+- [Social Co-op — системные механики и прототипирование](gamedev/coop-gameplay-prototyping.md) — изменяемое тело, температура, спасение и проверка игрового цикла.
 - [Hybrid Terrain & Neural Physics](gamedev/physics/hybrid-terrain-neural.md) — интерактивный песок и грунт, готовые модели, GPU MPM, процедурный upsampling и бенчмарки.
 - [Воксельный грунт и гранулярная симуляция](gamedev/physics/voxel-granular-simulation.md) — MPM, гибридное хранение, контакты и проверка качества.
 - [GPU DEM для сыпучих твёрдых тел](gamedev/physics/gpu-dem.md) — clumps, контакты, Vulkan и воспроизводимые тесты.

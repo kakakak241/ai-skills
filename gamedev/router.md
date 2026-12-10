@@ -36,3 +36,5 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 Для любой задачи Roblox сначала открыть [каталог Roblox](engines/roblox.md), [технические руководства](engines/roblox/README.md) и [правила агента](engines/roblox/AGENTS.md). Выбирать только нужные оригинальные навыки. Multiplayer: multiplayer + networking-security + persistence; UI: ui; импорт/перенос: asset-pipeline + rendering + engine-migration; карточки: card-games; релиз: testing + publishing. Проверять Studio/MCP по доступности и не объявлять неподтвержденный runtime готовым.
 
 Для matchmaking, MMR, Ranked, регионов и глобальной очереди дополнительно прочитай [адаптивный матчмейкинг](engines/roblox/matchmaking.md), затем multiplayer, networking-security, persistence, analytics и testing.
+
+Для Unity + Steam + FishNet + пространственного голоса открывай [практическое руководство Unity Steam Co-op](engines/unity-steam-coop.md). Для системных механик изменяемого тела, температуры и кооперативного прототипа — [Social Co-op prototyping](coop-gameplay-prototyping.md).
