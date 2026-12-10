@@ -16,6 +16,8 @@
 
 ## Голос и цена
 
+Для реализации своего proximity voice в Godot см. [MetaVoiceChat 4.3 → Godot](../audio/metavoicechat-godot-architecture.md): закреплённые исходники, параметры кодека и NetEQ, лицензии, альтернативы и матрица тестов. Голос не привязывать к rollback или игровому tick.
+
 - [Steam Voice](https://partner.steamgames.com/doc/features/voice): захват и кодек; доставка и 3D-микс остаются у игры. Хорошо для Steam-only. [EOS Voice/RTC](https://dev.epicgames.com/docs/epic-online-services/multiplayer/voice-and-rtc-interface/voice-interface/using-voice): hosted voice, Lobby RTC для комнаты; отдельные trusted rooms требуют безопасной выдачи токенов. Сначала проверить per-player PCM.
 - [MetaVoiceChat](https://github.com/Metater/MetaVoiceChat) и [UniVoice](https://github.com/adrenak/UniVoice) для Unity, [TwoVoip](https://store.godotengine.org/asset/goatchurch/twovoip/) для Godot: инструменты голоса, не собственная глобальная сеть. [Opus](https://opus-codec.org/license/) — кодек, [RNNoise](https://github.com/xiph/rnnoise) — шумоподавление. [Vivox](https://docs.unity.com/en-us/vivox-unity/developer-guide/channels/positional-channel-configuration) — managed voice с позиционными каналами.
 - Различать OSS, source-available, бесплатную управляемую услугу, бесплатный лимит и self-host. [Nakama](https://github.com/heroiclabs/nakama) не избавляет от БД и compute; [noray](https://github.com/foxssake/noray) не избавляет от хостинга/egress; [PlayFab](https://developer.microsoft.com/en-us/games/products/playfab/pricing/) и [Photon](https://www.photonengine.com/fusion/pricing) считать по конкретному тарифу. Бесплатный SDK ≠ неограниченный трафик.

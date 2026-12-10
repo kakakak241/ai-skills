@@ -50,6 +50,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godo
 
 ## Кооператив и сетевые провайдеры
 
+- [MetaVoiceChat → Godot](../../audio/metavoicechat-godot-architecture.md) — полный разбор голосового стека, захват, Opus, RNNoise, NetEQ, GodotSteam и native audio playback.
+
 - [Архитектура кооператива](../coop-architecture.md) — MultiplayerAPI, сменный транспорт, авторитет хоста, физический захват и голос.
 - [Стеки и тестирование](../coop-stacks.md) — ENet для LAN, Steam/EOS для онлайна, кроссплей и консольные ограничения.
 

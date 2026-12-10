@@ -29,6 +29,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 
 ## Маршрутизация PC/консольного кооператива
 
+Для Godot proximity voice, Opus/RNNoise, адаптивного jitter buffer, Steam Relay и C++ GDExtension сначала прочитай [полный разбор MetaVoiceChat и спецификацию порта](../audio/metavoicechat-godot-architecture.md). Это исследование исходников, не готовый плагин; лицензию Rust-обёртки NetEQ и совместимость транспорта проверить отдельно.
+
 Для 3D PvE с хостом на ПК прочитай [архитектуру кооператива](coop-architecture.md) и [критерии выбора стека](coop-stacks.md). Затем открой оригиналы навыков по multiplayer, physics-tuning, audio-design и headless testing для выбранного движка. Не выдавай LAN за реальный Relay и не предполагай совместимость консольных SDK по рабочей PC-сборке.
 
 ## Маршрутизация Roblox
