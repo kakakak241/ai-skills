@@ -40,3 +40,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 Для matchmaking, MMR, Ranked, регионов и глобальной очереди дополнительно прочитай [адаптивный матчмейкинг](engines/roblox/matchmaking.md), затем multiplayer, networking-security, persistence, analytics и testing.
 
 Для Unity + Steam + FishNet + пространственного голоса открывай [практическое руководство Unity Steam Co-op](engines/unity-steam-coop.md). Для системных механик изменяемого тела, температуры и кооперативного прототипа — [Social Co-op prototyping](coop-gameplay-prototyping.md).
+
+## Маршрутизация анализа сборок Unity
+
+Для AssetRipper, UnityPy, анализа доступных bundles, восстановления собственных ресурсов и разрешённого исследования сцен/ассетов сначала прочитай [AssetRipper](engines/assetripper.md), затем Unity, Blender asset production, UI/UX и навыки целевого движка по задаче. Проверяй права, версии инструментов и фактический результат экспорта; не включай чужие проприетарные ресурсы в игру.

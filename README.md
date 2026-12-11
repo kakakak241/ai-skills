@@ -54,6 +54,7 @@ npx skills list
 - [Godot Voxel Tools](gamedev/engines/godot-voxel-tools.md) — Transvoxel, SDF, разрушаемый ландшафт, трипланарные PBR-материалы, LOD и интеграция с Nebula.
 - [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — CSV/PO, шрифты, региональные локали, тесты.
 - [Unity](gamedev/engines/unity.md)
+- [AssetRipper — анализ сборок Unity](gamedev/engines/assetripper.md) — экспорт ресурсов, сцены, Blender/Godot, автоматизация и лицензирование.
 - [Производство и релиз](gamedev/production-release.md)
 - [Жанры и игровые системы](gamedev/genres.md)
 - [Unreal Engine 5](gamedev/engines/unreal.md)

@@ -22,3 +22,4 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill unit
 
 - [Unity и Godot из терминала](../../development/game-engine-cli.md) — работа без окна редактора, проверка и экспорт.
 - [Unity Steam Co-op](unity-steam-coop.md) — FishNet, FishySteamworks, MetaVoiceChat, CLI и сетевой QA.
+- [AssetRipper — анализ сборок и восстановление ресурсов](assetripper.md) — Primary Content, Unity Project, GLB, UnityPy, QA и правовые ограничения.
