@@ -4,6 +4,10 @@
 |---|---|
 | [router](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/router) | Определяет движок проекта и выбирает нужные навыки для задачи. |
 
+## Маршрутизация C++ и нативных игровых ядер
+
+Для C++ (.cpp/.hpp, CMakeLists.txt, SConstruct, .gdextension, Build.cs) сначала открой [C++ — навыки и техническая база](../development/cpp.md). Общий код: cpp-pro; тесты: cpp-testing, tdd; ускорение: performance-optimization, измерения и систематическая отладка. Godot: godot-gdextension и документация godot-cpp; Unreal: unreal-cpp-gameplay либо подходящие ue-* навыки. GPU Compute: Vulkan Guide, shader-programming, бенчмарки и CPU fallback. Не применять Unreal API к чистому C++.
+
 ## Маршрутизация локализации
 
 Для Godot UI, перевода строк, выбора локали, региональных вариантов, шрифтов и QA сначала прочитай [Godot Localization / TranslationServer](engines/godot-localization.md), затем подключи навыки GDScript, UI, architecture и тестирования.
