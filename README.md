@@ -31,6 +31,8 @@ npx skills list
 
 ### Ресурсы для разработки игр
 
+- [Realistic FPS Assets — модели, PBR и MCP-поиск](resources/realistic-fps-assets.md) — IRONLINE, Poly Haven API, 3D Asset Server, Sozai и каталог лицензий.
+
 - [Game Development Resources](resources/README.md) — 3D-модели, PBR, спрайты, UI, шрифты, анимации, SFX, музыка, сэмплы, программы и документация; правила лицензирования.
 - [itch.io — ассеты, инструменты, демо и публикация](resources/itch-io.md).
 

@@ -48,3 +48,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 ## Маршрутизация процедурного 3D-моделирования
 
 Для генерации hard-surface, модульных props, параметрической геометрии, CSG, GLB и LOD через CLI/MCP сначала прочитай [Sculta](../art/generation/sculta.md) и оригинальный SKILL.md. Сравни с готовыми лицензированными ассетами и Blender; для рига, анимаций, органики и полноценного PBR используй специализированный pipeline. Проверяй strict, масштаб, pivot, материалы и импорт в целевой движок; не прогоняй готовые PBR/rigged GLB через Sculta без проверки потерь.
+
+## Маршрутизация реалистичных FPS-ассетов
+
+Для детализированных FPS viewmodels, рук, персонажей, окружения, PBR и звуков сначала прочитай [Realistic FPS Assets](../resources/realistic-fps-assets.md). Используй IRONLINE как референс, Poly Haven для окружения и проверенные MCP/API для поиска. Затем выбирай Blender, PBR, animation, audio, asset-pipeline и performance-optimization по задаче. Не подменяй реалистичный визуал случайными low-poly моделями, не максимизируй polycount без профилирования и проверяй лицензию каждого файла.
