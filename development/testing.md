@@ -6,3 +6,4 @@
 | [tdd и codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/README.md) | Исправления с воспроизводимым тестом и границы модулей. | `npx skills add mattpocock/skills -a codex --skill tdd --skill codebase-design` |
 
 - [Unity и Godot из терминала](game-engine-cli.md) — команды, результаты тестов и границы headless-проверок.
+- [C++ — системная разработка и игровые ядра](cpp.md) — cpp-testing, GoogleTest/Catch2, CTest, sanitizers, fuzzing, differential testing и бенчмарки.
