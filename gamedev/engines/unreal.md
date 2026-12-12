@@ -14,3 +14,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill unre
 ```
 
 Подставь нужное имя из таблицы в `--skill`.
+
+## C++ и специализированные навыки
+
+См. [C++ — навыки и техническая база](../../development/cpp.md). Дополнительный набор [quodsoler/unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills): ue-cpp-foundations, ue-async-threading, ue-module-build-system, ue-mass-entity, ue-networking-replication и ue-testing-debugging. Автор ориентируется на UE 5.8; сверять с версией проекта, не устанавливать весь набор автоматически.
