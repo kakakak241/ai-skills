@@ -68,6 +68,8 @@ npx skills list
 
 ### Арт и интерфейсы
 
+- [Sculta — процедурное 3D-моделирование для AI-агентов](art/generation/sculta.md) — Rust CLI/WASM/MCP, hard-surface, CSG, GLB, проверки геометрии и границы Blender pipeline.
+
 - [HDRI — освещение, отражения и Godot Forward+](art/materials/hdri-lighting.md)
 
 - [PBR Materials — Material Maker, Materialize, AI и Godot](art/materials/pbr-tools.md)
