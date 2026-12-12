@@ -25,6 +25,11 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godo
 
 Подставь нужное имя из таблицы в `--skill`.
 
+## Нативный C++ / GDExtension
+
+- [godot-gdextension](https://www.skills.sh/fetasty/godot-skills/godot-gdextension) — сторонний навык по нативным расширениям, ориентирован на Godot 4.6; сверять с текущей версией проекта.
+- [C++ — навыки и техническая база](../../development/cpp.md) — cpp-pro, CMake, тестирование, SIMD, многопоточность и Vulkan Compute. Чистое ядро отделять от Godot API; сверять godot-cpp и экспортные шаблоны с закреплённой версией.
+
 ## Дополнительные навыки
 
 | Навык | Зачем нужен | Установка |
