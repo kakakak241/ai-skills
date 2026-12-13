@@ -60,3 +60,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 ## Маршрутизация FPS Game Feel
 
 Для FPS gunplay, отдачи, viewmodel, камеры, движения, акустики, читаемости и input lag сначала прочитай [FPS Game Feel](fps-game-feel.md), затем оригиналы fps-shooter, game-feel, input-systems, camera-systems, physics-tuning, audio-design и навыки целевого движка. Зафиксируй baseline, проверяй отдельно игровые и визуальные слои, измеряй задержку и frame pacing; не подменяй проверку качества субъективными рейтингами игр.
+
+## Маршрутизация геймдизайна и плейтестов
+
+Для концепции игры, core loop, ролей, перков, баланса, исследования аудитории и стадий производства сначала открой [Evidence-Based Game Design](evidence-based-game-design.md). Затем выбери brainstorming, prototype-fast, game-docs, level-design, game-feel, game-ui-ux и verification-before-completion по задаче. Отделяй гипотезу от результата плейтеста; не масштабируй непроверенные механики. Для технического FPS-отклика дополнительно используй [FPS Game Feel](fps-game-feel.md).
