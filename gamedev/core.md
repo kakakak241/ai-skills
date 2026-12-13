@@ -32,3 +32,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill crea
 ## FPS Game Feel
 
 - [FPS Game Feel](fps-game-feel.md) — доказательная база, управление, камера, viewmodel, анимации, звук, материалы, сеть и воспроизводимые тесты.
+
+## Доказательный геймдизайн
+
+- [Evidence-Based Game Design](evidence-based-game-design.md) — MDA, мотивация, осмысленные решения, системная глубина, плейтесты и критерии оценки механик.
