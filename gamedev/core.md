@@ -28,3 +28,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill crea
 ## Физика материалов и массовые частицы
 
 - [Hybrid Terrain & Neural Physics](physics/hybrid-terrain-neural.md) — MPM/PBD/XPBD, объёмный грунт, GPU-реконструкция, предобученные модели, визуальная супердетализация, измеримые критерии приёмки.
+
+## FPS Game Feel
+
+- [FPS Game Feel](fps-game-feel.md) — доказательная база, управление, камера, viewmodel, анимации, звук, материалы, сеть и воспроизводимые тесты.

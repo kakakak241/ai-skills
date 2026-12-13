@@ -56,3 +56,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 ## Маршрутизация реалистичных FPS-ассетов
 
 Для детализированных FPS viewmodels, рук, персонажей, окружения, PBR и звуков сначала прочитай [Realistic FPS Assets](../resources/realistic-fps-assets.md). Используй IRONLINE как референс, Poly Haven для окружения и проверенные MCP/API для поиска. Затем выбирай Blender, PBR, animation, audio, asset-pipeline и performance-optimization по задаче. Не подменяй реалистичный визуал случайными low-poly моделями, не максимизируй polycount без профилирования и проверяй лицензию каждого файла.
+
+## Маршрутизация FPS Game Feel
+
+Для FPS gunplay, отдачи, viewmodel, камеры, движения, акустики, читаемости и input lag сначала прочитай [FPS Game Feel](fps-game-feel.md), затем оригиналы fps-shooter, game-feel, input-systems, camera-systems, physics-tuning, audio-design и навыки целевого движка. Зафиксируй baseline, проверяй отдельно игровые и визуальные слои, измеряй задержку и frame pacing; не подменяй проверку качества субъективными рейтингами игр.

@@ -21,3 +21,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill plat
 ## Карточные автобаттлеры в Roblox
 
 [Card games / autobattlers](engines/roblox/card-games.md) — чистое серверное ядро, общий пул, seeded combat, боты, экономика, UI и инварианты. Используй вместе с оригинальным навыком card-game.
+
+## FPS: отзывчивость и материальность
+
+[FPS Game Feel](fps-game-feel.md) — техническое руководство и исследования; применять совместно с оригинальным навыком fps-shooter.
