@@ -47,6 +47,7 @@ npx skills list
 
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
+- [Evidence-Based Game Design — геймдизайн, плейтесты и производство](gamedev/evidence-based-game-design.md) — MDA, SDT, Riot/Valve/Ubisoft, этапы разработки, гипотезы и эксперименты по FPS-ролям и перкам.
 - [FPS Game Feel — управление, оружие, анимации и измерения](gamedev/fps-game-feel.md) — исследования, технические методы, Godot, критерии приёмки и A/B-тестирование.
 - [Кооперативные 3D-игры](gamedev/coop-architecture.md) — переиспользуемое сетевое ядро, физика и голос; [стеки и проверки релиза](gamedev/coop-stacks.md).
 - [Unity Steam Co-op — FishNet, FishySteamworks, MetaVoiceChat](gamedev/engines/unity-steam-coop.md) — CLI-first, сетевые API, интеграция, физика, голос и релизные тесты.
