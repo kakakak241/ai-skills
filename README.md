@@ -45,6 +45,8 @@ npx skills list
 
 ### Разработка игр
 
+- [Эволюционные игры и искусственная жизнь](gamedev/evolutionary-artificial-life.md) — генетическая морфология, MAP-Elites, noisy fitness, искусственная жизнь и воспроизводимые эксперименты.
+
 - [Выбор навыков по задаче](gamedev/router.md)
 - [Общие дисциплины разработки игр](gamedev/core.md)
 - [Evidence-Based Game Design — геймдизайн, плейтесты и производство](gamedev/evidence-based-game-design.md) — MDA, SDT, Riot/Valve/Ubisoft, этапы разработки, гипотезы и эксперименты по FPS-ролям и перкам.
