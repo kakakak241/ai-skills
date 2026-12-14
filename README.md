@@ -53,6 +53,7 @@ npx skills list
 - [Unity Steam Co-op — FishNet, FishySteamworks, MetaVoiceChat](gamedev/engines/unity-steam-coop.md) — CLI-first, сетевые API, интеграция, физика, голос и релизные тесты.
 - [Social Co-op — системные механики и прототипирование](gamedev/coop-gameplay-prototyping.md) — изменяемое тело, температура, спасение и проверка игрового цикла.
 - [Hybrid Terrain & Neural Physics](gamedev/physics/hybrid-terrain-neural.md) — интерактивный песок и грунт, готовые модели, GPU MPM, процедурный upsampling и бенчмарки.
+- [Voxel Games — арт-дирекшен, ассеты, рендеринг и разрушение](gamedev/voxel-games.md) — Drearystate/Vengi, опыт Teardown и Cloudpunk, meshing, свет, кооператив и критерии качества.
 - [Воксельный грунт и гранулярная симуляция](gamedev/physics/voxel-granular-simulation.md) — MPM, гибридное хранение, контакты и проверка качества.
 - [GPU DEM для сыпучих твёрдых тел](gamedev/physics/gpu-dem.md) — clumps, контакты, Vulkan и воспроизводимые тесты.
 - [Godot](gamedev/engines/godot.md)
