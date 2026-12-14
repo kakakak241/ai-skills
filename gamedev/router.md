@@ -66,3 +66,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 ## Маршрутизация геймдизайна и плейтестов
 
 Для концепции игры, core loop, ролей, перков, баланса, исследования аудитории и стадий производства сначала открой [Evidence-Based Game Design](evidence-based-game-design.md). Затем выбери brainstorming, prototype-fast, game-docs, level-design, game-feel, game-ui-ux и verification-before-completion по задаче. Отделяй гипотезу от результата плейтеста; не масштабируй непроверенные механики. Для технического FPS-отклика дополнительно используй [FPS Game Feel](fps-game-feel.md).
+
+## Маршрутизация генетической эволюции и искусственной жизни
+
+Для эволюционирующих NPC, морфологических геномов, функциональных вокселей и искусственной жизни сначала прочитай [Evolutionary Games & Artificial Life](evolutionary-artificial-life.md). Затем подключи game-ai, ai-behavior-trees-utility-ai, procedural-gen, performance-optimization, TDD и навыки целевого движка. Разделяй геном, фенотип и контроллер; сравнивай алгоритмы при равном бюджете оценок. Не заменяй эволюцию скрытыми контрмерами.
