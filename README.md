@@ -45,6 +45,8 @@ npx skills list
 
 ### Разработка игр
 
+- [AI Game Studio — агенты, MCP и генерация ассетов](gamedev/ai-game-studio-tools.md) — Claude Code Game Studios, Unreal Engine Skills, Blender MCP, Godot-MCP, Audio2Face-3D, ACE-Step и workflow для Codex.
+
 - [Эволюционные игры и искусственная жизнь](gamedev/evolutionary-artificial-life.md) — генетическая морфология, MAP-Elites, noisy fitness, искусственная жизнь и воспроизводимые эксперименты.
 
 - [Выбор навыков по задаче](gamedev/router.md)
