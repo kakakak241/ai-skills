@@ -45,6 +45,8 @@ npx skills list
 
 ### Разработка игр
 
+- [Agent-first game development — движки, Rust, графика и автономные агенты](gamedev/engines/agent-first-stacks.md) — сравнительный каталог, библиотеки, CLI/MCP, Playwright и протокол бенчмарков.
+
 - [AI Game Studio — агенты, MCP и генерация ассетов](gamedev/ai-game-studio-tools.md) — Claude Code Game Studios, Unreal Engine Skills, Blender MCP, Godot-MCP, Audio2Face-3D, ACE-Step и workflow для Codex.
 
 - [Эволюционные игры и искусственная жизнь](gamedev/evolutionary-artificial-life.md) — генетическая морфология, MAP-Elites, noisy fitness, искусственная жизнь и воспроизводимые эксперименты.
