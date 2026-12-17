@@ -64,6 +64,7 @@ npx skills list
 - [Воксельный грунт и гранулярная симуляция](gamedev/physics/voxel-granular-simulation.md) — MPM, гибридное хранение, контакты и проверка качества.
 - [GPU DEM для сыпучих твёрдых тел](gamedev/physics/gpu-dem.md) — clumps, контакты, Vulkan и воспроизводимые тесты.
 - [Godot](gamedev/engines/godot.md)
+- [Godot ECS — многопоточность и массовые симуляции](gamedev/engines/godot-ecs.md) — Godot ECS, Flecs, Stagehand, нативные расширения и протокол бенчмарков.
 - [Godot Voxel Tools](gamedev/engines/godot-voxel-tools.md) — Transvoxel, SDF, разрушаемый ландшафт, трипланарные PBR-материалы, LOD и интеграция с Nebula.
 - [Godot — TranslationServer и локализация игр](gamedev/engines/godot-localization.md) — CSV/PO, шрифты, региональные локали, тесты.
 - [Unity](gamedev/engines/unity.md)
