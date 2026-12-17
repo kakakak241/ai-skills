@@ -22,3 +22,20 @@
 - [Godot FAQ](https://github.com/godotengine/godot-docs/blob/master/about/faq.rst)
 
 Нативные библиотеки не собирались и не тестировались в рамках этой подборки.
+
+## ECS и Flecs: базовые знания для AI-агентов
+
+- Entity — идентификатор сущности; Component — данные (Position, Velocity, Health, Genome); System — пакетная логика над компонентами.
+- Flecs — библиотека C/C++ под MIT, не игровой движок. Archetype-таблицы группируют сущности по наборам компонентов; плотные колонки и queries помогают локальности кеша и выборочной обработке. Частые структурные изменения имеют стоимость.
+- Для Godot: C++ GDExtension + godot-cpp + Flecs; Godot сохраняет рендер, UI, звук и ввод. Передавать пакетные снимки и команды, а не делать вызов через границу языка на каждую сущность.
+- Системы движения, сенсорики, spatial hash, снарядов, HP, статусов, размножения и генетики — кандидаты на перенос после профилирования. ECS не заменяет пространственный индекс и не исправляет GPU bottleneck.
+- Многопоточность требует явных зависимостей, безопасных фаз записи и проверки порядка событий. Последовательное движение, читающее уже обновлённые позиции соседей, не эквивалентно пакетному обновлению по снимку. Сравнивать поведение и детерминизм, согласовывать изменения семантики.
+- Для оценки вклада архитектуры сравнивать GDScript, нативный C++ с плотными массивами без ECS и C++ + Flecs на одинаковом алгоритме, seed и release-нагрузке. Измерять также стоимость API, p95/p99 кадра и память. Не обещать ускорение без измерений.
+
+### Учебные материалы
+- [Entity Component System FAQ — автор Flecs](https://www.flecs.dev/ecs-faq/) — концепция, отличие от ООП и организация данных.
+- [Flecs documentation](https://www.flecs.dev/flecs/) — документация API, queries, systems, pipelines и threading.
+- [Flecs Quickstart](https://www.flecs.dev/flecs/Quickstart.html) — практическое начало работы.
+- [Flecs source and examples](https://github.com/SanderMertens/flecs) — исходники и лицензия.
+- [Entity component system — Wikipedia](https://en.wikipedia.org/wiki/Entity_component_system) — общий обзор.
+- [godot-cpp](https://github.com/godotengine/godot-cpp) — официальные C++ bindings; выбирать совместимую с проектом версию.
