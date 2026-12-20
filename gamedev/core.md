@@ -44,3 +44,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill crea
 ## Эволюционные игры и искусственная жизнь
 
 - [Evolutionary Games & Artificial Life](evolutionary-artificial-life.md) — наследуемая анатомия, поведение, отбор, QD, экспериментальные метрики и защита от ошибок симуляции.
+
+## Нарративный дизайн
+
+- [Narrative Design](narrative-design.md) — сюжет, сценарии, режиссура, диалоги и проверка.
