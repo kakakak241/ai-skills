@@ -45,6 +45,8 @@ npx skills list
 
 ### Разработка игр
 
+- [Narrative Design — сюжет, сценарии, режиссура и диалоги](gamedev/narrative-design.md) — реактивное повествование, персонажи, roguelike, локализация и источники.
+
 - [Agent-first game development — движки, Rust, графика и автономные агенты](gamedev/engines/agent-first-stacks.md) — сравнительный каталог, библиотеки, CLI/MCP, Playwright и протокол бенчмарков.
 
 - [AI Game Studio — агенты, MCP и генерация ассетов](gamedev/ai-game-studio-tools.md) — Claude Code Game Studios, Unreal Engine Skills, Blender MCP, Godot-MCP, Audio2Face-3D, ACE-Step и workflow для Codex.
