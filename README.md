@@ -84,6 +84,8 @@ npx skills list
 
 ### Арт и интерфейсы
 
+- [Pixelorama — редактор пиксельной графики](art/pixelorama.md) — open-source инструмент для спрайтов, тайлов, покадровой анимации и spritesheet; подходит для подготовки 2D-ассетов игр.
+
 - [Sculta — процедурное 3D-моделирование для AI-агентов](art/generation/sculta.md) — Rust CLI/WASM/MCP, hard-surface, CSG, GLB, проверки геометрии и границы Blender pipeline.
 
 - [HDRI — освещение, отражения и Godot Forward+](art/materials/hdri-lighting.md)
