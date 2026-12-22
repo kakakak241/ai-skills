@@ -38,6 +38,8 @@ npx skills list
 
 ### Разработка и тестирование
 
+- [Next.js + TypeScript — AI-first Web Development & B2C Micro-SaaS](development/nextjs-typescript-micro-saas.md) — Agent Skills, архитектура, SEO, платежи, безопасность, тестирование и релиз.
+
 - [C++ — системная разработка и игровые ядра](development/cpp.md) — Agent Skills, CMake, тестирование, SIMD, GDExtension, Unreal C++ и Vulkan Compute.
 - [Superpowers](development/superpowers.md)
 - [Тестирование и архитектура](development/testing.md)
