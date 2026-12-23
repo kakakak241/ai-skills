@@ -70,3 +70,7 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 ## Маршрутизация генетической эволюции и искусственной жизни
 
 Для эволюционирующих NPC, морфологических геномов, функциональных вокселей и искусственной жизни сначала прочитай [Evolutionary Games & Artificial Life](evolutionary-artificial-life.md). Затем подключи game-ai, ai-behavior-trees-utility-ai, procedural-gen, performance-optimization, TDD и навыки целевого движка. Разделяй геном, фенотип и контроллер; сравнивай алгоритмы при равном бюджете оценок. Не заменяй эволюцию скрытыми контрмерами.
+
+## Маршрутизация пикселизации, дизеринга и стилизованного рендеринга
+
+Для pixel art, low-resolution rendering, Bayer/blue-noise/error-diffusion dithering, color quantization, обработки фото/видео в спрайты и Godot post-processing сначала прочитай [Pixelation, Dithering & Stylized Rendering](pixelation-dithering-rendering.md). Затем выбери CanvasItem/Spatial shaders, SubViewport, image/video preprocessing и visual QA по конкретной задаче. Не накладывай глобальную пикселизацию на готовые спрайты без A/B-теста; сохраняй UI native-resolution, проверяй temporal flicker, alpha blending, aspect ratio, лицензии исходников и frame time.
