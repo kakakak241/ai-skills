@@ -1,0 +1,1049 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "development": "AI development, architecture and testing",
+    "gamedev": "Game design, gameplay and production",
+    "gamedev/engines": "Game engines and technical stacks",
+    "gamedev/engines/roblox": "Roblox technical knowledge base",
+    "gamedev/physics": "Physics and simulation",
+    "art": "Art direction, assets and graphics",
+    "audio": "Sound, music and voice",
+    "automation": "Automation",
+    "resources": "Assets, tools and resource directories"
+  },
+  "guides": [
+    {
+      "id": "art/blender/asset-production",
+      "path": "art/blender/asset-production.md",
+      "title": "Модели и ассеты в Blender",
+      "category": "art",
+      "topics": [
+        "Альтернатива для процедурной геометрии"
+      ]
+    },
+    {
+      "id": "art/blender/scenario-expert",
+      "path": "art/blender/scenario-expert.md",
+      "title": "Blender Expert — Scenario",
+      "category": "art",
+      "topics": []
+    },
+    {
+      "id": "art/generation/imagegen",
+      "path": "art/generation/imagegen.md",
+      "title": "Генерация изображений",
+      "category": "art",
+      "topics": []
+    },
+    {
+      "id": "art/generation/scenario",
+      "path": "art/generation/scenario.md",
+      "title": "Генеративные ассеты — Scenario",
+      "category": "art",
+      "topics": []
+    },
+    {
+      "id": "art/generation/sculta",
+      "path": "art/generation/sculta.md",
+      "title": "Sculta — процедурное 3D-моделирование для AI-агентов",
+      "category": "art",
+      "topics": [
+        "Назначение и выбор инструмента",
+        "Возможности и технические правила",
+        "Обновление v0.4.7 (2026-12-14)",
+        "Подключение CLI и MCP",
+        "Smoke test и игровой pipeline",
+        "Важное ограничение GLB round trip",
+        "Производительность и зрелость",
+        "Лицензирование и связанные инструменты",
+        "Процедурные игровые ассеты и модульная морфология",
+        "Контракт между генератором и движком",
+        "Минимальный эксперимент перед внедрением"
+      ]
+    },
+    {
+      "id": "art/materials/hdri-lighting",
+      "path": "art/materials/hdri-lighting.md",
+      "title": "HDRI — Image-Based Lighting, отражения и Godot 4 Forward+",
+      "category": "art",
+      "topics": [
+        "Что такое HDRI",
+        "Бесплатные ресурсы",
+        "Интеграция в Godot 4 Forward+",
+        "Калибровка материалов в интерьере",
+        "Проверка результата"
+      ]
+    },
+    {
+      "id": "art/materials/pbr-instanced-materials",
+      "path": "art/materials/pbr-instanced-materials.md",
+      "title": "PBR для массовых инстансов и перенос карт со сканов",
+      "category": "art",
+      "topics": []
+    },
+    {
+      "id": "art/materials/pbr-tools",
+      "path": "art/materials/pbr-tools.md",
+      "title": "PBR Materials — инструменты и рабочий процесс",
+      "category": "art",
+      "topics": [
+        "Выбор инструмента",
+        "Material Maker — основной инструмент",
+        "Materialize — из изображения",
+        "Нейросети и Python",
+        "Готовая фотограмметрия — эталон",
+        "Экспорт PBR и Godot 4 Forward+",
+        "Материалы с направленной фактурой",
+        "Критерии приёмки",
+        "Связанный раздел"
+      ]
+    },
+    {
+      "id": "art/pixelorama",
+      "path": "art/pixelorama.md",
+      "title": "Pixelorama — редактор пиксельной графики",
+      "category": "art",
+      "topics": [
+        "Для чего использовать",
+        "Платформы и лицензия",
+        "Ссылки",
+        "Практическое применение"
+      ]
+    },
+    {
+      "id": "art/ui-ux",
+      "path": "art/ui-ux.md",
+      "title": "Арт-дирекшен и UI/UX",
+      "category": "art",
+      "topics": [
+        "anthropics/skills",
+        "Дополнительные навыки"
+      ]
+    },
+    {
+      "id": "audio/beat-production-workflow",
+      "path": "audio/beat-production-workflow.md",
+      "title": "Beat Production Workflow — автономная работа LLM",
+      "category": "audio",
+      "topics": [
+        "1. Бриф и подготовка",
+        "2. Музыкальная идея и грув",
+        "3. Аранжировка",
+        "4. Сведение",
+        "5. Цикл обратной связи",
+        "6. Приёмка и результаты",
+        "Шаблон постановки задачи"
+      ]
+    },
+    {
+      "id": "audio/elevenlabs",
+      "path": "audio/elevenlabs.md",
+      "title": "Игровой звук и музыка",
+      "category": "audio",
+      "topics": []
+    },
+    {
+      "id": "audio/game-audio-workflow",
+      "path": "audio/game-audio-workflow.md",
+      "title": "Игровой звук: от записи и синтеза до проверки в движке",
+      "category": "audio",
+      "topics": [
+        "1. Сначала звуковая карта, потом библиотека файлов",
+        "2. Три способа сделать ассет",
+        "A. Foley — записать действие",
+        "B. Библиотеки — найти хороший исходник",
+        "C. Синтез и гибрид — построить звук из слоёв",
+        "3. Инструменты и подготовка файлов",
+        "4. Внедрение и проверка",
+        "5. Источники для Foley физических материалов",
+        "Существующие AI-навыки"
+      ]
+    },
+    {
+      "id": "audio/llm-music-studio",
+      "path": "audio/llm-music-studio.md",
+      "title": "LLM Music Studio — инструментальная музыка и битмейкинг",
+      "category": "audio",
+      "topics": [
+        "Выбор маршрута",
+        "Agent Skills и MCP",
+        "Инструменты",
+        "Сэмплы и источники звука",
+        "Исследования и сообщества",
+        "Практический процесс"
+      ]
+    },
+    {
+      "id": "audio/metavoicechat-godot-architecture",
+      "path": "audio/metavoicechat-godot-architecture.md",
+      "title": "MetaVoiceChat 4.3 → Godot 4: техническая декомпозиция и спецификация порта",
+      "category": "audio",
+      "topics": [
+        "0. Решение и границы",
+        "Статусы утверждений",
+        "1. Лицензии и зависимости",
+        "2. Карта подсистем исходного проекта",
+        "3. Потоки данных",
+        "4. Аудиоформат и параметры 4.3",
+        "5. Захват микрофона",
+        "6. Input pipeline, фильтры, mute, speaking",
+        "7. Кодек и порядок обработки",
+        "8. Транспорт и frame metadata",
+        "Godot integration",
+        "9. Legacy jitter: почему не надо копировать старый output",
+        "10. NetEQ 4.3: подтверждённая реализация",
+        "Порт native ABI (DESIGN)",
+        "11. Новый output: очереди, realtime и lifecycle",
+        "12. Два варианта вывода в Godot",
+        "13. Пространственный звук, эффекты, рации",
+        "14. Бюджеты задержки и сети",
+        "15. Контракты предлагаемого Godot модуля",
+        "16. Структура файлов",
+        "17. Тесты: перенос покрытия исходника и дополнительные критерии",
+        "18. План реализации и gates для Codex",
+        "Agent task",
+        "19. Параметры, которые ещё не подтверждены",
+        "20. Первичные источники (фиксированные ссылки)"
+      ]
+    },
+    {
+      "id": "audio/music-composition-skills",
+      "path": "audio/music-composition-skills.md",
+      "title": "Music Composition Skills",
+      "category": "audio",
+      "topics": [
+        "Установка",
+        "Каталог навыков",
+        "Метод для игровых лупов",
+        "Ограничения"
+      ]
+    },
+    {
+      "id": "audio/music-production",
+      "path": "audio/music-production.md",
+      "title": "Music Production",
+      "category": "audio",
+      "topics": [
+        "Альтернативный маршрут для электронных битов",
+        "Установка"
+      ]
+    },
+    {
+      "id": "audio/music-research",
+      "path": "audio/music-research.md",
+      "title": "Music Research & Community",
+      "category": "audio",
+      "topics": [
+        "Исследования",
+        "Форумы и эксперименты",
+        "Сообщества и учебные материалы",
+        "Что перенести в workflow"
+      ]
+    },
+    {
+      "id": "audio/sound-effects",
+      "path": "audio/sound-effects.md",
+      "title": "Sound Effects",
+      "category": "audio",
+      "topics": [
+        "Установка"
+      ]
+    },
+    {
+      "id": "automation/python",
+      "path": "automation/python.md",
+      "title": "Python и генераторы",
+      "category": "automation",
+      "topics": []
+    },
+    {
+      "id": "development/CODEX_AI_AGENTS_GUIDE",
+      "path": "development/CODEX_AI_AGENTS_GUIDE.md",
+      "title": "Codex, AI-агенты, MCP и Skills",
+      "category": "development",
+      "topics": [
+        "1. В чём вообще смысл AI-агентов?",
+        "2. Основные понятия",
+        "3. Что такое AI-агент",
+        "Чем агент отличается от чат-бота",
+        "Ограничения",
+        "4. Что такое Codex",
+        "Codex и ChatGPT: что использовать?",
+        "5. Что такое MCP (Model Context Protocol)",
+        "Примеры использования",
+        "Нужен ли MCP для каждой программы?",
+        "Как добавить MCP в Codex",
+        "6. Что такое Skills (навыки)",
+        "Как устроен Skill",
+        "Как выбираются навыки",
+        "Где хранить навыки",
+        "Как установить готовые навыки",
+        "Какие навыки устанавливать?",
+        "7. Что такое AGENTS.md",
+        "8. Как всё соединяется",
+        "9. Первичная настройка Windows",
+        "Шаг 1. Установи Git и GitHub CLI",
+        "Шаг 2. Установи Codex",
+        "Шаг 3. Открой проект",
+        "Шаг 4. Организуй файлы",
+        "Шаг 5. Проверь разрешения",
+        "10. Как правильно ставить задачи агенту",
+        "11. Рабочий процесс над реальным проектом",
+        "Полезные команды Git",
+        "12. Безопасность и распространённые ошибки",
+        "13. Частые вопросы",
+        "14. С чего начать прямо сейчас",
+        "15. Итог",
+        "16. Документация и источники"
+      ]
+    },
+    {
+      "id": "development/cpp",
+      "path": "development/cpp.md",
+      "title": "C++ — системная разработка, игровые ядра и производительность",
+      "category": "development",
+      "topics": [
+        "Универсальные навыки",
+        "Игровой C++",
+        "Установка в Codex",
+        "Техническая база (не Agent Skills)",
+        "Правила разработки и проверки"
+      ]
+    },
+    {
+      "id": "development/game-engine-cli",
+      "path": "development/game-engine-cli.md",
+      "title": "Unity и Godot из терминала: разработка с AI-агентами",
+      "category": "development",
+      "topics": [
+        "Unity: три разных инструмента",
+        "Godot: файлы, импорт, проверка, экспорт",
+        "Рабочий цикл агента",
+        "Официальные инструменты Unity для агентов"
+      ]
+    },
+    {
+      "id": "development/nextjs-typescript-micro-saas",
+      "path": "development/nextjs-typescript-micro-saas.md",
+      "title": "Next.js + TypeScript — AI-first Web Development & B2C Micro-SaaS",
+      "category": "development",
+      "topics": [
+        "Agent Skills и инструменты",
+        "Документация и практические руководства",
+        "Референс коммерческого продукта",
+        "Рекомендуемый workflow Codex",
+        "Экономика B2C",
+        "Критерии готовности"
+      ]
+    },
+    {
+      "id": "development/superpowers",
+      "path": "development/superpowers.md",
+      "title": "Superpowers",
+      "category": "development",
+      "topics": []
+    },
+    {
+      "id": "development/testing",
+      "path": "development/testing.md",
+      "title": "Тестирование и архитектура",
+      "category": "development",
+      "topics": []
+    },
+    {
+      "id": "gamedev/ai-game-studio-tools",
+      "path": "gamedev/ai-game-studio-tools.md",
+      "title": "AI Game Studio — агенты, MCP и генерация ассетов",
+      "category": "gamedev",
+      "topics": [
+        "Выбор инструмента",
+        "1. Claude Code Game Studios",
+        "2. Unreal Engine Skills for Claude Code",
+        "3. MCP for Blender (ранее Blender MCP)",
+        "4. Godot-MCP",
+        "5. NVIDIA Audio2Face-3D",
+        "6. ACE-Step 1.5",
+        "Общий workflow для Codex / Claude Code",
+        "Связанные разделы AI Skills"
+      ]
+    },
+    {
+      "id": "gamedev/coop-architecture",
+      "path": "gamedev/coop-architecture.md",
+      "title": "Архитектура кооперативной 3D-игры",
+      "category": "gamedev",
+      "topics": [
+        "Границы переиспользуемого пакета",
+        "Симуляция и физика",
+        "Лобби и восстановление",
+        "Пространственный голос"
+      ]
+    },
+    {
+      "id": "gamedev/coop-gameplay-prototyping",
+      "path": "gamedev/coop-gameplay-prototyping.md",
+      "title": "Social co-op: системные механики, изменяемое тело и прототип",
+      "category": "gamedev",
+      "topics": [
+        "1. Сначала потребность, затем механика",
+        "2. Пример универсального ресурса тела",
+        "3. Игровая температура, а не CFD",
+        "4. Состояния и спасение",
+        "5. Декомпозиция и game feel",
+        "6. Экспериментальная песочница"
+      ]
+    },
+    {
+      "id": "gamedev/coop-stacks",
+      "path": "gamedev/coop-stacks.md",
+      "title": "Кооп: выбор стека, голос и проверка релиза",
+      "category": "gamedev",
+      "topics": [
+        "Выбор сети и движка",
+        "Голос и цена",
+        "Проверка, которая отличает LAN от релиза",
+        "Разбор чужих игр: как проверять",
+        "Коммерческие Godot-игры: четыре модели кооператива",
+        "Практическая интеграция Unity Steam-only"
+      ]
+    },
+    {
+      "id": "gamedev/core",
+      "path": "gamedev/core.md",
+      "title": "Общие дисциплины разработки игр",
+      "category": "gamedev",
+      "topics": [
+        "Воксельные игры",
+        "Физика материалов и массовые частицы",
+        "FPS Game Feel",
+        "Доказательный геймдизайн",
+        "Эволюционные игры и искусственная жизнь",
+        "Нарративный дизайн"
+      ]
+    },
+    {
+      "id": "gamedev/engines/agent-first-stacks",
+      "path": "gamedev/engines/agent-first-stacks.md",
+      "title": "Agent-first game development stacks",
+      "category": "gamedev/engines",
+      "topics": [
+        "Движки и фреймворки",
+        "Библиотеки и арт-пайплайн",
+        "Автономный цикл",
+        "Протокол сравнительного исследования",
+        "Промпт для исследования"
+      ]
+    },
+    {
+      "id": "gamedev/engines/assetripper",
+      "path": "gamedev/engines/assetripper.md",
+      "title": "AssetRipper — анализ сборок Unity и восстановление ассетов",
+      "category": "gamedev/engines",
+      "topics": [
+        "Источники и инструменты",
+        "Когда применять",
+        "Workflow для AI-агента",
+        "Что исследовать",
+        "Примеры постановки задач",
+        "Выходные данные и QA"
+      ]
+    },
+    {
+      "id": "gamedev/engines/godot-ecs",
+      "path": "gamedev/engines/godot-ecs.md",
+      "title": "Godot ECS — массовые симуляции и многопоточность",
+      "category": "gamedev/engines",
+      "topics": [
+        "Выбор",
+        "Архитектура для агентов",
+        "Проверка перед внедрением",
+        "Официальные источники",
+        "ECS и Flecs: базовые знания для AI-агентов",
+        "Учебные материалы"
+      ]
+    },
+    {
+      "id": "gamedev/engines/godot-localization",
+      "path": "gamedev/engines/godot-localization.md",
+      "title": "Godot 4 — Localization / TranslationServer",
+      "category": "gamedev/engines",
+      "topics": [
+        "1. Источники и навыки",
+        "2. Целевые локали",
+        "3. Архитектура",
+        "4. Реализация",
+        "5. Качество переводов",
+        "6. Шрифты и адаптивный UI",
+        "7. Тестирование и критерии готовности",
+        "8. Задание AI-агенту"
+      ]
+    },
+    {
+      "id": "gamedev/engines/godot-scenario",
+      "path": "gamedev/engines/godot-scenario.md",
+      "title": "Godot Expert — Scenario",
+      "category": "gamedev/engines",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/godot-voxel-tools",
+      "path": "gamedev/engines/godot-voxel-tools.md",
+      "title": "Voxel Tools для Godot — объёмный ландшафт, Transvoxel и материалы",
+      "category": "gamedev/engines",
+      "topics": [
+        "Оригиналы и установка",
+        "Что даёт библиотека",
+        "Архитектурный вариант: воксели и локальный MPM",
+        "Контроль качества"
+      ]
+    },
+    {
+      "id": "gamedev/engines/godot",
+      "path": "gamedev/engines/godot.md",
+      "title": "Godot",
+      "category": "gamedev/engines",
+      "topics": [
+        "Нативный C++ / GDExtension",
+        "Дополнительные навыки",
+        "Локализация",
+        "Освещение и отражения",
+        "GPU Compute и интерактивные материалы",
+        "Воксельные и деформируемые миры",
+        "Кооператив и сетевые провайдеры",
+        "CLI и автоматизация",
+        "Godot 4.8 Stable — актуализация 2026-12-11",
+        "Физика, Jolt и кооператив",
+        "Рендеринг, материалы, VFX",
+        "UI, аудио, редактор и платформы",
+        "Миграционный чек-лист (4.5/4.6/4.7 → 4.8)",
+        "Приоритеты для лесного физического кооператива (пример How to Chop)"
+      ]
+    },
+    {
+      "id": "gamedev/engines/other",
+      "path": "gamedev/engines/other.md",
+      "title": "Другие движки",
+      "category": "gamedev/engines",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox",
+      "path": "gamedev/engines/roblox.md",
+      "title": "Roblox",
+      "category": "gamedev/engines",
+      "topics": [
+        "Техническая база знаний",
+        "Roblox UI — аналог Unity uGUI",
+        "Выбор UI-стека",
+        "Архитектура сложного игрового интерфейса",
+        "Drag & Drop",
+        "Визуал, адаптивность и производительность",
+        "Источники UI",
+        "Реклама, User Acquisition и монетизация",
+        "Два независимых направления",
+        "Допуск к рекламе внутри игры",
+        "Реализация Rewarded Video (Luau)",
+        "Ads Manager — привлечение игроков",
+        "Экономика и эксперименты",
+        "Официальные источники"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/analytics",
+      "path": "gamedev/engines/roblox/analytics.md",
+      "title": "Аналитика и эксперименты",
+      "category": "gamedev/engines/roblox",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox/asset-pipeline",
+      "path": "gamedev/engines/roblox/asset-pipeline.md",
+      "title": "Импорт ассетов: Blender / Godot / Unity → Roblox",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Pipeline"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/audio",
+      "path": "gamedev/engines/roblox/audio.md",
+      "title": "Звук и музыка",
+      "category": "gamedev/engines/roblox",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox/card-games",
+      "path": "gamedev/engines/roblox/card-games.md",
+      "title": "Карточные игры и автобаттлеры",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Модель",
+        "Матч",
+        "Экономика и боты",
+        "UI"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/development-tools",
+      "path": "gamedev/engines/roblox/development-tools.md",
+      "title": "Инструменты разработки Roblox",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Репозиторий",
+        "Studio MCP"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/engine-migration",
+      "path": "gamedev/engines/roblox/engine-migration.md",
+      "title": "Перенос Unity / Godot → Roblox",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Порядок"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/localization",
+      "path": "gamedev/engines/roblox/localization.md",
+      "title": "Локализация Roblox",
+      "category": "gamedev/engines/roblox",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox/matchmaking",
+      "path": "gamedev/engines/roblox/matchmaking.md",
+      "title": "Адаптивный матчмейкинг, MMR и регионы",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Референсы",
+        "Roblox: возможности и пределы",
+        "Режимы и Automatic",
+        "Rule expansion и score",
+        "Распределенная архитектура",
+        "Рейтинг FFA",
+        "UX и аналитика",
+        "Реализация и тесты",
+        "Источники и проверка API"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/monetization",
+      "path": "gamedev/engines/roblox/monetization.md",
+      "title": "Монетизация",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Надежное начисление"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/multiplayer",
+      "path": "gamedev/engines/roblox/multiplayer.md",
+      "title": "Мультиплеер и лобби",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Межсерверный протокол"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/networking-security",
+      "path": "gamedev/engines/roblox/networking-security.md",
+      "title": "Сетевая безопасность",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Протокол",
+        "Античит"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/performance",
+      "path": "gamedev/engines/roblox/performance.md",
+      "title": "Производительность и оптимизация",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Инструменты",
+        "Приоритеты"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/persistence",
+      "path": "gamedev/engines/roblox/persistence.md",
+      "title": "Сохранения и облачное состояние",
+      "category": "gamedev/engines/roblox",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox/physics",
+      "path": "gamedev/engines/roblox/physics.md",
+      "title": "Физика Roblox",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Надежность"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/publishing",
+      "path": "gamedev/engines/roblox/publishing.md",
+      "title": "Публикация и управление версиями",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Release pipeline"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/README",
+      "path": "gamedev/engines/roblox/README.md",
+      "title": "Roblox — техническая база знаний",
+      "category": "gamedev/engines/roblox",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox/rendering",
+      "path": "gamedev/engines/roblox/rendering.md",
+      "title": "Графика, PBR и освещение",
+      "category": "gamedev/engines/roblox",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox/social",
+      "path": "gamedev/engines/roblox/social.md",
+      "title": "Социальные механики и совместная игра",
+      "category": "gamedev/engines/roblox",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/roblox/testing",
+      "path": "gamedev/engines/roblox/testing.md",
+      "title": "Тестирование и Definition of Done",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Уровни",
+        "Отчет"
+      ]
+    },
+    {
+      "id": "gamedev/engines/roblox/ui",
+      "path": "gamedev/engines/roblox/ui.md",
+      "title": "UI: Native, React Luau, Fusion",
+      "category": "gamedev/engines/roblox",
+      "topics": [
+        "Выбор",
+        "Рабочий процесс"
+      ]
+    },
+    {
+      "id": "gamedev/engines/unity-scenario",
+      "path": "gamedev/engines/unity-scenario.md",
+      "title": "Unity Expert — Scenario",
+      "category": "gamedev/engines",
+      "topics": []
+    },
+    {
+      "id": "gamedev/engines/unity-steam-coop",
+      "path": "gamedev/engines/unity-steam-coop.md",
+      "title": "Unity: физический кооператив в Steam — FishNet, FishySteamworks, MetaVoiceChat",
+      "category": "gamedev/engines",
+      "topics": [
+        "Разделение ответственности",
+        "1. CLI-first, но не editor-free",
+        "2. Интеграция по этапам",
+        "3. FishNet: публичные API и алгоритмы",
+        "4. Голос",
+        "5. Архитектура проекта",
+        "6. Release gate"
+      ]
+    },
+    {
+      "id": "gamedev/engines/unity",
+      "path": "gamedev/engines/unity.md",
+      "title": "Unity",
+      "category": "gamedev/engines",
+      "topics": [
+        "CLI и автоматизация"
+      ]
+    },
+    {
+      "id": "gamedev/engines/unreal",
+      "path": "gamedev/engines/unreal.md",
+      "title": "Unreal Engine 5",
+      "category": "gamedev/engines",
+      "topics": [
+        "C++ и специализированные навыки"
+      ]
+    },
+    {
+      "id": "gamedev/engines/web",
+      "path": "gamedev/engines/web.md",
+      "title": "Веб-игры",
+      "category": "gamedev/engines",
+      "topics": []
+    },
+    {
+      "id": "gamedev/evidence-based-game-design",
+      "path": "gamedev/evidence-based-game-design.md",
+      "title": "Evidence-Based Game Design — проектирование, плейтесты и производство игр",
+      "category": "gamedev",
+      "topics": [
+        "1. Источники и границы доказательности",
+        "2. От опыта игрока к механикам",
+        "3. Стадии и критерии перехода",
+        "4. Исследовательский процесс",
+        "5. Соревновательный FPS: роли, перки и тактическая глубина",
+        "6. Шаблоны для проекта и AI-агента",
+        "One-page concept",
+        "Карточка механики / эксперимента",
+        "Промпт для агента",
+        "7. Связанные навыки и материалы"
+      ]
+    },
+    {
+      "id": "gamedev/evolutionary-artificial-life",
+      "path": "gamedev/evolutionary-artificial-life.md",
+      "title": "Эволюционные игры, искусственная жизнь и процедурная морфология",
+      "category": "gamedev",
+      "topics": [
+        "1. Исследования: приоритетный список",
+        "2. Игровые референсы и проверяемые гипотезы",
+        "3. Архитектурные принципы",
+        "4. Воспроизводимые эксперименты",
+        "5. Навыки и порядок агента"
+      ]
+    },
+    {
+      "id": "gamedev/fps-game-feel",
+      "path": "gamedev/fps-game-feel.md",
+      "title": "FPS Game Feel — управление, оружие, анимации, акустика и измерения",
+      "category": "gamedev",
+      "topics": [
+        "1. Доказательная база",
+        "2. Навыки и порядок работы",
+        "3. Архитектура кадра и ввода",
+        "Godot",
+        "4. Viewmodel и анимации",
+        "5. Звук, окружение и обратная связь",
+        "6. Сеть и проверяемость",
+        "7. Измерения и критерии приёмки",
+        "8. Типичные ошибки",
+        "Связь с геймдизайном"
+      ]
+    },
+    {
+      "id": "gamedev/genres",
+      "path": "gamedev/genres.md",
+      "title": "Жанры и игровые системы",
+      "category": "gamedev",
+      "topics": [
+        "Карточные автобаттлеры в Roblox",
+        "FPS: отзывчивость и материальность"
+      ]
+    },
+    {
+      "id": "gamedev/narrative-design",
+      "path": "gamedev/narrative-design.md",
+      "title": "Narrative Design, Storytelling & Direction",
+      "category": "gamedev",
+      "topics": [
+        "Маршрутизация навыков",
+        "Workflow агента",
+        "Сюжет и режиссура",
+        "Реактивные диалоги и повторяемые забеги",
+        "Редактура и локализация",
+        "Приемка",
+        "Источники и разборы",
+        "Дополнительные ресурсы для изучения"
+      ]
+    },
+    {
+      "id": "gamedev/physics/gpu-dem",
+      "path": "gamedev/physics/gpu-dem.md",
+      "title": "GPU DEM для сыпучих твёрдых тел",
+      "category": "gamedev/physics",
+      "topics": [
+        "Геометрия и контакты",
+        "GPU и диагностика"
+      ]
+    },
+    {
+      "id": "gamedev/physics/hybrid-terrain-neural",
+      "path": "gamedev/physics/hybrid-terrain-neural.md",
+      "title": "Hybrid Terrain & Neural Physics — perceptual real-time material simulation",
+      "category": "gamedev/physics",
+      "topics": [
+        "1. Оригинальные навыки и документация",
+        "2. Классическая и гибридная физика",
+        "3. Neural Physics: готовые модели, данные, ограничения",
+        "4. Архитектуры для A/B",
+        "5. GPU-first checklist",
+        "6. Визуальные референсы и QA",
+        "7. Бенчмарки и gates"
+      ]
+    },
+    {
+      "id": "gamedev/physics/voxel-granular-simulation",
+      "path": "gamedev/physics/voxel-granular-simulation.md",
+      "title": "Воксельный грунт и гранулярная симуляция",
+      "category": "gamedev/physics",
+      "topics": [
+        "Навыки",
+        "Технологии и методы",
+        "Генерация формы частиц для DEM",
+        "Исследования и зачем их читать",
+        "Быстрая проверка"
+      ]
+    },
+    {
+      "id": "gamedev/pixelation-dithering-rendering",
+      "path": "gamedev/pixelation-dithering-rendering.md",
+      "title": "Pixelation, Dithering & Stylized Rendering",
+      "category": "gamedev",
+      "topics": [
+        "1. Термины и различия",
+        "Pixel art",
+        "Pixelation",
+        "Dithering",
+        "Color quantization / palette reduction",
+        "Low-poly",
+        "2. Где это полезно",
+        "3. 2D production",
+        "4. 3D rendering",
+        "A. Low-resolution SubViewport",
+        "B. Screen-space pixelation shader",
+        "C. Per-material / per-object stylization",
+        "D. Hybrid",
+        "5. Godot 4.x implementation notes",
+        "6. Dithering implementation choices",
+        "7. Photos and video → game assets",
+        "Still image pipeline",
+        "Video → flipbook / sprite sheet",
+        "8. AI-assisted asset workflow",
+        "Пример задания AI-агенту",
+        "9. Quality gates and benchmarking",
+        "10. Практические кейсы и художественные ориентиры",
+        "11. Рекомендации для ADAPT-OR-DIE",
+        "12. Ключевые выводы",
+        "13. Дополнительные техники stylized rendering и post-processing",
+        "Экранные эффекты и цветовая обработка",
+        "Свет и цвет материалов",
+        "Контуры, распад и локальная геометрия",
+        "Выбор эффекта по слою",
+        "14. Godot: архитектура эффектов",
+        "Практические заметки по отдельным эффектам",
+        "15. Комбинации: что сочетается, а что конфликтует",
+        "16. Специальный приоритет для ADAPT-OR-DIE",
+        "Рекомендуемые эксперименты",
+        "Важные ограничения ADAPT-OR-DIE",
+        "Минимальный протокол эксперимента",
+        "17. Общий принцип выбора"
+      ]
+    },
+    {
+      "id": "gamedev/production-release",
+      "path": "gamedev/production-release.md",
+      "title": "Производство и релиз",
+      "category": "gamedev",
+      "topics": [
+        "itch.io",
+        "Поиск аналогов физической механики",
+        "От концепции до релиза"
+      ]
+    },
+    {
+      "id": "gamedev/router",
+      "path": "gamedev/router.md",
+      "title": "Выбор навыков по задаче",
+      "category": "gamedev",
+      "topics": [
+        "Быстрый выбор",
+        "Маршрутизация C++ и нативных игровых ядер",
+        "Маршрутизация локализации",
+        "Маршрутизация физики материалов",
+        "Маршрутизация воксельных миров",
+        "Маршрутизация PC/консольного кооператива",
+        "Маршрутизация Roblox",
+        "Маршрутизация анализа сборок Unity",
+        "Маршрутизация процедурного 3D-моделирования",
+        "Маршрутизация реалистичных FPS-ассетов",
+        "Маршрутизация FPS Game Feel",
+        "Маршрутизация геймдизайна и плейтестов",
+        "Маршрутизация генетической эволюции и искусственной жизни",
+        "Маршрутизация пикселизации, дизеринга и стилизованного рендеринга"
+      ]
+    },
+    {
+      "id": "gamedev/stylized-niagara-vfx",
+      "path": "gamedev/stylized-niagara-vfx.md",
+      "title": "Stylized Niagara VFX — полезные методы для Godot (внешний навык)",
+      "category": "gamedev",
+      "topics": [
+        "Что полезно перенять",
+        "Применение к ADAPT-OR-DIE",
+        "Лицензия и происхождение"
+      ]
+    },
+    {
+      "id": "gamedev/voxel-games",
+      "path": "gamedev/voxel-games.md",
+      "title": "Voxel Games — арт-дирекшен, ассеты, рендеринг, разрушение и производство",
+      "category": "gamedev",
+      "topics": [
+        "1. Сначала определить, зачем игре воксели",
+        "2. Что действительно сделали другие студии",
+        "3. Арт-дирекшен: как избежать вида случайно конвертированных кубиков",
+        "4. Инструменты и воспроизводимый asset pipeline",
+        "5. Исследования и технические методы",
+        "6. Разрушения, физика и игровой цикл",
+        "7. Кооператив и сохранения",
+        "8. Форумы и опыт сообщества — гипотезы, не научные результаты",
+        "9. Измеримая приёмка и порядок работы агента",
+        "10. Навыки и оригиналы"
+      ]
+    },
+    {
+      "id": "resources/itch-io",
+      "path": "resources/itch-io.md",
+      "title": "itch.io — ресурсы для разработчиков, ассеты и релиз",
+      "category": "resources",
+      "topics": [
+        "Каталоги и фильтры",
+        "Проверка лицензии и импорт",
+        "Публикация и тестирование",
+        "Butler CLI / автоматизация",
+        "Применение к проектам"
+      ]
+    },
+    {
+      "id": "resources/README",
+      "path": "resources/README.md",
+      "title": "Game Development Resources",
+      "category": "resources",
+      "topics": [
+        "Правила лицензирования и работы агента",
+        "Универсальные игровые ассеты",
+        "3D-модели и окружение",
+        "PBR, текстуры и HDRI",
+        "Спрайты, пиксель-арт, UI и шрифты",
+        "Риггинг и анимации",
+        "Звуковые эффекты (SFX, Foley, ambience)",
+        "Готовая музыка и лупы",
+        "Инструментальные сэмплы, SoundFont, SFZ",
+        "Бесплатные инструменты производства",
+        "Музыкальный продакшен через LLM",
+        "Документация, референсы и релиз",
+        "Быстрый выбор по типу ассета",
+        "Как поручать поиск агенту",
+        "Практический пайплайн HDRI"
+      ]
+    },
+    {
+      "id": "resources/realistic-fps-assets",
+      "path": "resources/realistic-fps-assets.md",
+      "title": "Realistic FPS Assets — бесплатные модели, PBR и автоматизация поиска",
+      "category": "resources",
+      "topics": [
+        "Приоритетные GitHub-проекты",
+        "IRONLINE: практический референс",
+        "Автоматизированный поиск",
+        "Критерии качества и интеграции"
+      ]
+    }
+  ]
+}
