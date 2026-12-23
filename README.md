@@ -47,6 +47,8 @@ npx skills list
 
 ### Разработка игр
 
+- [Pixelation, Dithering & Stylized Rendering](gamedev/pixelation-dithering-rendering.md) — пикселизация, Bayer/Blue-noise/Error-diffusion dithering, Godot 2D/3D, обработка фото и видео в игровые ассеты, AI-assisted pipeline и visual QA.
+
 - [Narrative Design — сюжет, сценарии, режиссура и диалоги](gamedev/narrative-design.md) — реактивное повествование, персонажи, roguelike, локализация и источники.
 
 - [Agent-first game development — движки, Rust, графика и автономные агенты](gamedev/engines/agent-first-stacks.md) — сравнительный каталог, библиотеки, CLI/MCP, Playwright и протокол бенчмарков.
