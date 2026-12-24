@@ -90,3 +90,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 ## Маршрутизация пикселизации, дизеринга и стилизованного рендеринга
 
 Для pixel art, low-resolution rendering, Bayer/blue-noise/error-diffusion dithering, color quantization, обработки фото/видео в спрайты и Godot post-processing сначала прочитай [Pixelation, Dithering & Stylized Rendering](pixelation-dithering-rendering.md). Затем выбери CanvasItem/Spatial shaders, SubViewport, image/video preprocessing и visual QA по конкретной задаче. Не накладывай глобальную пикселизацию на готовые спрайты без A/B-теста; сохраняй UI native-resolution, проверяй temporal flicker, alpha blending, aspect ratio, лицензии исходников и frame time.
+
+
+## Godot 4.8: Native First
+
+Перед рефакторингом, оптимизацией, нативной сериализацией и выбором GDExtension прочитай [аудит современных API Godot 4.8](engines/godot-native-first-4.8.md). Сначала измерь baseline и проверь установленный API.

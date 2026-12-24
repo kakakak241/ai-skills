@@ -479,6 +479,22 @@
       ]
     },
     {
+      "id": "gamedev/engines/godot-native-first-4.8",
+      "path": "gamedev/engines/godot-native-first-4.8.md",
+      "title": "Godot 4.8: Native First — аудит и модернизация",
+      "category": "gamedev/engines",
+      "topics": [
+        "Порядок принятия решений",
+        "GDScript, данные, сцены и память",
+        "Потоки и C++",
+        "2D и физика",
+        "Сеть и сериализация",
+        "UI, локализация и экспорт",
+        "Минимальная проверка",
+        "Первичные источники"
+      ]
+    },
+    {
       "id": "gamedev/engines/godot-scenario",
       "path": "gamedev/engines/godot-scenario.md",
       "title": "Godot Expert — Scenario",
@@ -965,7 +981,8 @@
         "Маршрутизация FPS Game Feel",
         "Маршрутизация геймдизайна и плейтестов",
         "Маршрутизация генетической эволюции и искусственной жизни",
-        "Маршрутизация пикселизации, дизеринга и стилизованного рендеринга"
+        "Маршрутизация пикселизации, дизеринга и стилизованного рендеринга",
+        "Godot 4.8: Native First"
       ]
     },
     {

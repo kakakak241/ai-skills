@@ -1,5 +1,7 @@
 # Godot
 
+Для модернизации проекта на Godot 4.8: [Native First — аудит и актуальные API](godot-native-first-4.8.md).
+
 | Навык | Зачем нужен |
 |---|---|
 | [godot-gdscript](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/godot-gdscript) | Типизированный GDScript, жизненный цикл и совместимость. |
