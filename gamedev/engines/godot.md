@@ -1,6 +1,6 @@
 # Godot
 
-Для модернизации проекта на Godot 4.8: [Native First — аудит и актуальные API](godot-native-first-4.8.md).
+Для модернизации проекта на Godot 4.8: [Native First — аудит и актуальные API](godot-native-first-4.8.md). Для Steam: [Godot + Steam Native First](godot-steam-native-first.md).
 
 | Навык | Зачем нужен |
 |---|---|

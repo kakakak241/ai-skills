@@ -502,6 +502,21 @@
       "topics": []
     },
     {
+      "id": "gamedev/engines/godot-steam-native-first",
+      "path": "gamedev/engines/godot-steam-native-first.md",
+      "title": "Godot + Steam Native First (Godot 4.8 / GodotSteam 4.24)",
+      "category": "gamedev/engines",
+      "topics": [
+        "Порядок",
+        "P2P, комнаты, идентичность",
+        "Rich Presence и Steam Input",
+        "Cloud, достижения, Workshop",
+        "Snapshot/host migration",
+        "SteamPipe и выпуск",
+        "Первичные источники"
+      ]
+    },
+    {
       "id": "gamedev/engines/godot-voxel-tools",
       "path": "gamedev/engines/godot-voxel-tools.md",
       "title": "Voxel Tools для Godot — объёмный ландшафт, Transvoxel и материалы",
@@ -982,7 +997,8 @@
         "Маршрутизация геймдизайна и плейтестов",
         "Маршрутизация генетической эволюции и искусственной жизни",
         "Маршрутизация пикселизации, дизеринга и стилизованного рендеринга",
-        "Godot 4.8: Native First"
+        "Godot 4.8: Native First",
+        "Godot + Steam Native First"
       ]
     },
     {

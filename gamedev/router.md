@@ -95,3 +95,8 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill rout
 ## Godot 4.8: Native First
 
 Перед рефакторингом, оптимизацией, нативной сериализацией и выбором GDExtension прочитай [аудит современных API Godot 4.8](engines/godot-native-first-4.8.md). Сначала измерь baseline и проверь установленный API.
+
+
+## Godot + Steam Native First
+
+Для Steamworks/GodotSteam 4.24, AppID, LAN/SDR, модов, Cloud, Presence, Input, Deck и SteamPipe прочитай [проверенный гайд](engines/godot-steam-native-first.md). Не выдавай локальный тест за live Steam и не используй общий AppID для постоянных записей.

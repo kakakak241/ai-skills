@@ -2,7 +2,7 @@
 
 Автоматически создан из заголовков файлов. Редактируй исходный документ, а не этот индекс.
 Для выбора под задачу: [маршрутизатор](gamedev/router.md).
-Всего документов: **82**.
+Всего документов: **83**.
 
 ## AI development, architecture and testing
 
@@ -39,6 +39,7 @@
 - [Godot 4 — Localization / TranslationServer](gamedev/engines/godot-localization.md)
 - [Godot 4.8: Native First — аудит и модернизация](gamedev/engines/godot-native-first-4.8.md)
 - [Godot Expert — Scenario](gamedev/engines/godot-scenario.md)
+- [Godot + Steam Native First (Godot 4.8 / GodotSteam 4.24)](gamedev/engines/godot-steam-native-first.md)
 - [Voxel Tools для Godot — объёмный ландшафт, Transvoxel и материалы](gamedev/engines/godot-voxel-tools.md)
 - [Godot](gamedev/engines/godot.md)
 - [Другие движки](gamedev/engines/other.md)
