@@ -17,7 +17,14 @@ GROUPS = {
     "automation": "Automation",
     "resources": "Assets, tools and resource directories",
 }
-EXCLUDED = {"README.md", "AGENTS.md", "CONTRIBUTING.md", "CATALOG.md", "gamedev/engines/roblox/AGENTS.md"}
+EXCLUDED = {
+    "README.md", "AGENTS.md", "CONTRIBUTING.md", "CATALOG.md",
+    "gamedev/engines/roblox/AGENTS.md",
+    # Exact MIT-licensed source files lack an H1 and are indexed once by the
+    # portable guide development/grill-me.md, not as duplicate guides.
+    "development/grill-me/upstream/grill-me/SKILL.md",
+    "development/grill-me/upstream/grilling/SKILL.md",
+}
 GENERATED = {"CATALOG.md", "catalog.json"}
 LINK = re.compile(r'\]\((?:<([^>]+)>|([^\s)]+))(?:\s+"[^"]*")?\)')
 FENCE = re.compile(r"^\s*(?:```|~~~).*?$", re.M)

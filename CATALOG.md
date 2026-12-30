@@ -2,13 +2,14 @@
 
 Автоматически создан из заголовков файлов. Редактируй исходный документ, а не этот индекс.
 Для выбора под задачу: [маршрутизатор](gamedev/router.md).
-Всего документов: **83**.
+Всего документов: **84**.
 
 ## AI development, architecture and testing
 
 - [Codex, AI-агенты, MCP и Skills](development/CODEX_AI_AGENTS_GUIDE.md)
 - [C++ — системная разработка, игровые ядра и производительность](development/cpp.md)
 - [Unity и Godot из терминала: разработка с AI-агентами](development/game-engine-cli.md)
+- [Grill Me / Grilling — интервью и проверка решений](development/grill-me.md)
 - [Next.js + TypeScript — AI-first Web Development & B2C Micro-SaaS](development/nextjs-typescript-micro-saas.md)
 - [Superpowers](development/superpowers.md)
 - [Тестирование и архитектура](development/testing.md)

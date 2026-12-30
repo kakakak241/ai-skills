@@ -12,6 +12,7 @@
 
 | Задача | Первое руководство | Дополнительно |
 |---|---|---|
+| Детально проверить план, идею или дизайн | [Grill Me / Grilling](development/grill-me.md) | [Superpowers](development/superpowers.md), [Game design](gamedev/evidence-based-game-design.md) |
 | Придумать и проверить игру | [Game design](gamedev/evidence-based-game-design.md) | [Жанры](gamedev/genres.md), [core](gamedev/core.md) |
 | Сюжет, диалоги, персонажи | [Narrative design](gamedev/narrative-design.md) | [Локализация Godot](gamedev/engines/godot-localization.md) |
 | Godot | [Godot](gamedev/engines/godot.md) | [Scenario](gamedev/engines/godot-scenario.md), [ECS](gamedev/engines/godot-ecs.md) |
@@ -40,7 +41,7 @@
 - `automation/` — автоматизация.
 - `resources/` — ресурсы, инструменты и лицензирование.
 
-Это каталог и авторские справочники, а не копии чужих SKILL.md. Существующие пути сохранены.
+Это каталог и авторские справочники, а не массовое зеркало чужих SKILL.md. Отдельные оригиналы, явно добавленные для воспроизводимости, хранятся с проверенной лицензией и зафиксированным источником. Существующие пути сохранены.
 
 ## Подключить внешний навык
 
