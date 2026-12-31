@@ -13,6 +13,7 @@
 | Задача | Первое руководство | Дополнительно |
 |---|---|---|
 | Детально проверить план, идею или дизайн | [Grill Me / Grilling](development/grill-me.md) | [Superpowers](development/superpowers.md), [Game design](gamedev/evidence-based-game-design.md) |
+| RPG, roguelike, tower defense, survival-crafting, game feel, save/load, Godot CI, Steam | [8 локальных игровых SKILL.md](gamedev/awesome-gamedev-skills.md) | [Жанры](gamedev/genres.md), [Godot](gamedev/engines/godot.md) |
 | Придумать и проверить игру | [Game design](gamedev/evidence-based-game-design.md) | [Жанры](gamedev/genres.md), [core](gamedev/core.md) |
 | Сюжет, диалоги, персонажи | [Narrative design](gamedev/narrative-design.md) | [Локализация Godot](gamedev/engines/godot-localization.md) |
 | Godot | [Godot](gamedev/engines/godot.md) | [Scenario](gamedev/engines/godot-scenario.md), [ECS](gamedev/engines/godot-ecs.md) |

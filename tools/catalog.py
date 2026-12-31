@@ -49,7 +49,8 @@ def title_of(path, body):
 def catalog(root=ROOT):
     entries = []
     for path, body in documents(root):
-        if path in EXCLUDED:
+        # Exact upstream skill/reference files are indexed once by the local guide.
+        if path in EXCLUDED or path.startswith("gamedev/awesome-gamedev-skills/upstream/"):
             continue
         g = group(path)
         if g is None:

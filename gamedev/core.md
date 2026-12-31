@@ -7,13 +7,13 @@
 | [ai-behavior-trees-utility-ai](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/ai-behavior-trees-utility-ai) | Деревья поведения и выбор действий по utility score. |
 | [procedural-gen](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/procedural-gen) | Генерация уровней, шумы, seed, воспроизводимость. |
 | [dialogue-systems](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/dialogue-systems) | Диалоги, ветвления, условия и локализация. |
-| [save-systems](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/save-systems) | Сохранения, слоты, атомарная запись и миграции. |
+| [save-systems](awesome-gamedev-skills/upstream/skills/disciplines/save-systems/SKILL.md) | Сохранения, слоты, атомарная запись и миграции. |
 | [audio-design](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/audio-design) | Громкость, микшер, вариативность SFX, музыка. |
 | [shader-programming](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/shader-programming) | Принципы шейдеров, Fresnel, эффекты поверхности. |
 | [physics-tuning](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/physics-tuning) | Настройка timestep, CCD, демпфирования и коллизий. |
 | [level-design](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/level-design) | Блок-аут, темп уровней, обучение и предотвращение тупиков. |
 | [input-systems](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/input-systems) | Схемы управления, deadzone, переназначение и буфер ввода. |
-| [game-feel](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-feel) | Отклик, анимации, частицы, hit-stop и тактильность взаимодействия. |
+| [game-feel](awesome-gamedev-skills/upstream/skills/disciplines/game-feel/SKILL.md) | Отклик, анимации, частицы, hit-stop и тактильность взаимодействия. |
 | [game-ui-ux](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-ui-ux) | HUD, меню, фокус, адаптивность и доступность. |
 | [camera-systems](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/camera-systems) | Камера, сглаживание, deadzone, ракурсы. |
 | [performance-optimization](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/performance-optimization) | Профилирование CPU/GPU и приоритет измеримых оптимизаций. |
@@ -48,3 +48,5 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill crea
 ## Нарративный дизайн
 
 - [Narrative Design](narrative-design.md) — сюжет, сценарии, режиссура, диалоги и проверка.
+
+Локальные зафиксированные оригиналы и правила применения: [Awesome Gamedev Skills](awesome-gamedev-skills.md).

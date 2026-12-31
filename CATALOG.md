@@ -2,7 +2,7 @@
 
 Автоматически создан из заголовков файлов. Редактируй исходный документ, а не этот индекс.
 Для выбора под задачу: [маршрутизатор](gamedev/router.md).
-Всего документов: **84**.
+Всего документов: **85**.
 
 ## AI development, architecture and testing
 
@@ -17,6 +17,7 @@
 ## Game design, gameplay and production
 
 - [AI Game Studio — агенты, MCP и генерация ассетов](gamedev/ai-game-studio-tools.md)
+- [Awesome Gamedev Agent Skills — восемь зафиксированных навыков](gamedev/awesome-gamedev-skills.md)
 - [Архитектура кооперативной 3D-игры](gamedev/coop-architecture.md)
 - [Social co-op: системные механики, изменяемое тело и прототип](gamedev/coop-gameplay-prototyping.md)
 - [Кооп: выбор стека, голос и проверка релиза](gamedev/coop-stacks.md)

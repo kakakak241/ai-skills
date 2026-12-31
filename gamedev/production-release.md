@@ -4,7 +4,7 @@
 |---|---|
 | [game-jam](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-jam) | Ограничение объёма и проверка сборки перед дедлайном. |
 | [prototype-fast](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/prototype-fast) | Быстрый greybox-прототип для проверки одной гипотезы. |
-| [steam-publish](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/steam-publish) | SteamPipe, депо, beta-ветки и загрузка сборок. |
+| [steam-publish](awesome-gamedev-skills/upstream/skills/workflows/steam-publish/SKILL.md) | SteamPipe, депо, beta-ветки и загрузка сборок. |
 | [itch-publish](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/itch-publish) | Публикация и обновление через butler. |
 | [game-docs](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-docs) | Краткий GDD и актуализация документации фич. |
 
@@ -28,3 +28,5 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill game
 ## От концепции до релиза
 
 См. [Evidence-Based Game Design](evidence-based-game-design.md): исследование аудитории, концепция, прототип, pre-production, vertical slice, production, alpha/beta, релиз и поддержка; артефакты и критерии go/pivot/stop. Используй совместно с prototype-fast и game-docs.
+
+Локальные зафиксированные оригиналы и правила применения: [Awesome Gamedev Skills](awesome-gamedev-skills.md).

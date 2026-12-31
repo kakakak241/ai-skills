@@ -383,6 +383,16 @@
       ]
     },
     {
+      "id": "gamedev/awesome-gamedev-skills",
+      "path": "gamedev/awesome-gamedev-skills.md",
+      "title": "Awesome Gamedev Agent Skills — восемь зафиксированных навыков",
+      "category": "gamedev",
+      "topics": [
+        "Применение",
+        "Источник и лицензия"
+      ]
+    },
+    {
       "id": "gamedev/coop-architecture",
       "path": "gamedev/coop-architecture.md",
       "title": "Архитектура кооперативной 3D-игры",

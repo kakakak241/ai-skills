@@ -19,7 +19,7 @@
 | [godot-multiplayer](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/godot-multiplayer) | ENet, RPC и синхронизация сетевых объектов. |
 | [godot-export](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/godot-export) | Экспортные пресеты, CLI-сборки, Web-заголовки. |
 | [godot-csharp](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/godot-csharp) | Godot .NET, C#, взаимодействие с GDScript. |
-| [godot-gdscript-headless-testing](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/godot-gdscript-headless-testing) | Автоматические headless-тесты и CI. |
+| [godot-gdscript-headless-testing](../awesome-gamedev-skills/upstream/skills/godot/godot-gdscript-headless-testing/SKILL.md) | Автоматические headless-тесты и CI. |
 
 ```sh
 npx skills add gamedev-skills/awesome-gamedev-agent-skills -a codex --skill godot-gdscript
@@ -155,3 +155,5 @@ func ray_hit(origin: Vector3, target: Vector3) -> bool:
 - Менеджер модов: manifest, версии, зависимости, порядок, ошибки, включение до забега, перезапуск при необходимости. Workshop — опциональный адаптер. Total conversion через отключение базового контента, альтернативный режим/стартовый сценарий и профиль, не обещать замену любого алгоритма.
 - Mod State API: зарегистрированные динамические компоненты, scopes entity/run/session/profile, стабильные ссылки, версии и миграции, сериализуемый scheduler (handler ID, payload, due tick, order), RNG streams. Не сериализовать произвольные coroutine stacks, closures или внешние ресурсы. Доверенные скрипты обязаны явно использовать контракт для migration compatibility.
 - Проверка: внешний пакет с картой, режимом, оружием, уникальным GDScript-эффектом, синергиями, органом, боссом, NPC, диалогами и собственным состоянием; второй пакет для total conversion. Без правок ядра/пересборки C++. Проверить зависимости, конфликт, удаление, ошибки, сохранения, co-op и миграцию. См. [ECS](godot-ecs.md), [кооператив](../coop-architecture.md), [диалоги](../narrative-design.md).
+
+Локальные зафиксированные оригиналы и правила применения: [Awesome Gamedev Skills](../awesome-gamedev-skills.md).
